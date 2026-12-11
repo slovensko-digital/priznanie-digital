@@ -6,7 +6,6 @@ import '../styles/libs.css'
 
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/router'
-import { setLocale } from 'yup'
 import { calculate } from '../lib/calculation'
 import { TaxFormUserInput } from '../types/TaxFormUserInput'
 import { TaxForm } from '../types/TaxForm'
@@ -29,22 +28,6 @@ import { Plausible } from '../components/Plausible'
 import Head from 'next/head'
 import { checkCookie } from '../lib/cookie'
 import getConfig from '../lib/runtimeConfig'
-
-setLocale({
-  mixed: {
-    default: 'Hodnota nie je správna',
-    required: 'Toto pole musí byť vyplnené',
-  },
-  number: {
-    min: 'Môže mať hodnotu najmenej ${min}',
-    max: 'Môže mať hodnotu najviac ${max}',
-  },
-  string: {
-    min: 'Musí mať aspoň ${min} znakov',
-    max: 'Môže mať maximálne ${max} znakov',
-    length: 'Musí mať presne ${length} znakov',
-  },
-})
 
 const taxFormUserInputToTaxForm = (input: TaxFormUserInput): TaxForm => {
   return calculate(setDate(input))
