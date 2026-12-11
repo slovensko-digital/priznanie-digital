@@ -25,7 +25,7 @@ export default tseslint.config(
   js.configs.recommended,
   tseslint.configs.recommended,
   [
-    globalIgnores(["**/node_modules", "**/public", ".next", "*.config.*"]),
+    globalIgnores(["**/node_modules", "**/public", ".next", ".claude", "*.config.*", "jest.rawTransformer.js"]),
     {
       extends: fixupConfigRules(
         compat.extends(
