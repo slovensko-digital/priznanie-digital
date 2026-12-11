@@ -1095,15 +1095,15 @@ describe('Summary page', () => {
   it('displays correct first & last name', () => {
     cy.visit('/osobne-udaje')
 
-    getInput('meno_priezvisko').type('Ján Jan')
-    cy.contains('Ján Janušík').click()
+    getInput('meno_priezvisko').type('Ján Such')
+    cy.contains('Ján Suchal').click()
     getInput('meno_priezvisko').clear()
     getInput('meno_priezvisko').type('Jozef Mrkva') // write different name into search input
     next()
 
     assertUrl('/suhrn')
     cy.get('[data-test=r005_meno]').contains('Ján')
-    cy.get('[data-test=r004_priezvisko]').contains('Janušík')
+    cy.get('[data-test=r004_priezvisko]').contains('Suchal')
   })
   ;[
     '/prijmy-a-vydavky',
