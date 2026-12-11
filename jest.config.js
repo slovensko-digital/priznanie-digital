@@ -21,6 +21,7 @@ const customJestConfig = {
     '/__tests__/testCases/',
     '/__tests__/utils/',
     '/cypress',
+    '/.claude/',
   ],
   moduleFileExtensions: [
     ...defaults.moduleFileExtensions,
@@ -30,8 +31,8 @@ const customJestConfig = {
     'xml',
   ],
   transform: {
-    '\\.xml$': 'jest-raw-loader',
-    '\\.xsd$': 'jest-raw-loader',
+    '\\.xml$': '<rootDir>/jest.rawTransformer.js',
+    '\\.xsd$': '<rootDir>/jest.rawTransformer.js',
   },
 }
 

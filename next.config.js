@@ -1,4 +1,6 @@
 module.exports = {
+  // rodnecislo is ESM-only; this also makes next/jest transpile it for tests
+  transpilePackages: ['rodnecislo'],
   // runtime env vars (NEXT_PUBLIC_*) are read at run time in src/lib/runtimeConfig.ts
   // this allows us to deploy one bundle into multiple envs
   /**
