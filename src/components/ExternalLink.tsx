@@ -1,7 +1,6 @@
 import React from 'react'
 
-export interface ExternalLinkProps
-  extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
+export interface ExternalLinkProps extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
   href: string
   children: React.ReactNode
 }

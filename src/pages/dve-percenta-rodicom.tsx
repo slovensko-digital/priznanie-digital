@@ -315,15 +315,14 @@ const DvePercentaRodicom: Page<DvePercentaRodicomUserInput> = ({
 }
 
 type ParentErrors = {
-  [K in keyof NonNullable<
-    DvePercentaRodicomUserInput['dve_percenta_rodicA']
-  >]?: string
+  [
+    K in keyof NonNullable<DvePercentaRodicomUserInput['dve_percenta_rodicA']>
+  ]?: string
 }
 
 type Errors = {
   [K in keyof DvePercentaRodicomUserInput]?: K extends
-    | 'dve_percenta_rodicA'
-    | 'dve_percenta_rodicB'
+    'dve_percenta_rodicA' | 'dve_percenta_rodicB'
     ? ParentErrors
     : string
 }
