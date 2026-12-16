@@ -2,6 +2,8 @@ import { checkCookie } from '../src/lib/cookie'
 
 describe('cookie', () => {
   describe('#checkCookie', () => {
+    const originalDocument = global['document']
+
     beforeAll(() => {
       global['document'] = {
         cookie: '',
@@ -9,7 +11,7 @@ describe('cookie', () => {
     })
 
     afterAll(() => {
-      delete global['document']
+      global['document'] = originalDocument
     })
 
     it('should return true if cookie has expected value', () => {

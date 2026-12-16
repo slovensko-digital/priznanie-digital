@@ -1,6 +1,7 @@
-FROM node:24.21-alpine AS base
+FROM node:26.15-alpine AS base
 
-RUN corepack enable
+# Node 25+ no longer bundles corepack
+RUN npm install -g corepack@0.37.0 && corepack enable
 RUN apk add --no-cache libc6-compat
 WORKDIR /app
 
