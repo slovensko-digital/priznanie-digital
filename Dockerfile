@@ -1,4 +1,4 @@
-FROM node:26.15-alpine AS base
+FROM node:26.15.1-alpine AS base
 
 # Node 25+ no longer bundles corepack
 RUN npm install -g corepack@0.37.0 && corepack enable
