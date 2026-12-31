@@ -60,7 +60,7 @@ export interface Hlavicka {
   titulZa: string
   adresaTrvPobytu: AdresaTrvPobytu
   nerezident: string
-  prepojeniePar2: string
+  kontrolaPar2: string
   adresaObvPobytu: AdresaObvPobytu
   zastupca: Zastupca
 }
@@ -576,7 +576,7 @@ interface Pril1cPar30caVydavkySportRiadok {
   s02: string
   s03: string
 }
-interface Pril1cPar30caVydavkySport {
+interface VydavkySport {
   r01: Pril1cPar30caVydavkySportRiadok
   r02: Pril1cPar30caVydavkySportRiadok
   r03: Pril1cPar30caVydavkySportRiadok
@@ -585,6 +585,17 @@ interface Pril1cPar30caVydavkySport {
   r06: string
   r07: string
   r08: string
+}
+interface SportOrganizacia {
+  cisloOrg: string
+  datumZaciatku: string
+  ico: string
+  nazov: string
+  adresa: AdresaObvPobytu
+}
+interface Pril1cPar30caVydavkySport {
+  VydavkySport: VydavkySport
+  sportOrganizacia: SportOrganizacia
 }
 
 export interface Pr4 {
@@ -738,6 +749,7 @@ export interface Telo {
   uplatnujemPar17ods17_ods3a4: string
   ukoncujemUplatnovaniePar17ods17_ods1a2: string
   ukoncujemUplatnovaniePar17ods17_ods3a4: string
+  zdanitelnePrijmyPar6ods1: string
   tabulka1a: Tabulka1a
   tabulka1b: Tabulka1b
   r39: string

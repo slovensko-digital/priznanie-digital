@@ -33,7 +33,7 @@ const sampleSchema: OutputJson = {
         stat: '',
       },
       nerezident: '0',
-      prepojeniePar2: '0',
+      kontrolaPar2: '0',
       adresaObvPobytu: {
         ulica: '',
         cislo: '',
@@ -204,6 +204,7 @@ const sampleSchema: OutputJson = {
       uplatnujemPar17ods17_ods3a4: '0',
       ukoncujemUplatnovaniePar17ods17_ods1a2: '0',
       ukoncujemUplatnovaniePar17ods17_ods3a4: '0',
+      zdanitelnePrijmyPar6ods1: '',
       tabulka1a: {
         t1r1: {
           s1: '',
@@ -249,14 +250,6 @@ const sampleSchema: OutputJson = {
       r45: '',
       r46: '',
       r47: {
-        rok: '2020',
-        udaje: {
-          r02: '',
-          r03: '',
-          r04: '',
-        },
-      },
-      r48: {
         rok: '2021',
         udaje: {
           r02: '',
@@ -264,7 +257,7 @@ const sampleSchema: OutputJson = {
           r04: '',
         },
       },
-      r49: {
+      r48: {
         rok: '2022',
         udaje: {
           r02: '',
@@ -272,7 +265,7 @@ const sampleSchema: OutputJson = {
           r04: '',
         },
       },
-      r50: {
+      r49: {
         rok: '2023',
         udaje: {
           r02: '',
@@ -280,8 +273,16 @@ const sampleSchema: OutputJson = {
           r04: '',
         },
       },
-      r50a: {
+      r50: {
         rok: '2024',
+        udaje: {
+          r02: '',
+          r03: '',
+          r04: '',
+        },
+      },
+      r50a: {
+        rok: '2025',
         udaje: {
           r02: '',
           r04: '',
@@ -726,39 +727,53 @@ const sampleSchema: OutputJson = {
         r12: '',
       },
       pril1cPar30caVydavkySport: {
-        r01: {
-          s01Od: '',
-          s01Do: '',
-          s02: '',
-          s03: '',
+        VydavkySport: {
+          r01: {
+            s01Od: '',
+            s01Do: '',
+            s02: '',
+            s03: '',
+          },
+          r02: {
+            s01Od: '',
+            s01Do: '',
+            s02: '',
+            s03: '',
+          },
+          r03: {
+            s01Od: '',
+            s01Do: '',
+            s02: '',
+            s03: '',
+          },
+          r04: {
+            s01Od: '',
+            s01Do: '',
+            s02: '',
+            s03: '',
+          },
+          r05: {
+            s01Od: '',
+            s01Do: '',
+            s02: '',
+            s03: '',
+          },
+          r06: '',
+          r07: '',
+          r08: '',
         },
-        r02: {
-          s01Od: '',
-          s01Do: '',
-          s02: '',
-          s03: '',
+        sportOrganizacia: {
+          cisloOrg: '',
+          datumZaciatku: '',
+          ico: '',
+          nazov: '',
+          adresa: {
+            ulica: '',
+            cislo: '',
+            psc: '',
+            obec: '',
+          },
         },
-        r03: {
-          s01Od: '',
-          s01Do: '',
-          s02: '',
-          s03: '',
-        },
-        r04: {
-          s01Od: '',
-          s01Do: '',
-          s02: '',
-          s03: '',
-        },
-        r05: {
-          s01Od: '',
-          s01Do: '',
-          s02: '',
-          s03: '',
-        },
-        r06: '',
-        r07: '',
-        r08: '',
       },
       pril2PodielyNaZisku: {
         pr1: '',
@@ -812,7 +827,7 @@ const sampleSchema: OutputJson = {
         pr1: '',
         pr2: '',
         pr3: '',
-        pr4: '16',
+        pr4: '13',
         pr5: '',
         pr6: '',
         pr7: '',
