@@ -26,7 +26,7 @@
 		<xsl:apply-templates select="./titulZa"/>
 		<xsl:apply-templates select="./adresaTrvPobytu"/>
 		<xsl:apply-templates select="./nerezident"/>
-		<xsl:apply-templates select="./prepojeniePar2"/>
+		<xsl:apply-templates select="./kontrolaPar2"/>
 		<xsl:apply-templates select="./adresaObvPobytu"/>
 		<xsl:apply-templates select="./zastupca"/>
 	</xsl:template>
@@ -108,7 +108,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Druh daňov&#233;ho priznania</xsl:text>
+		<xsl:text>Druh daňového priznania</xsl:text>
 		<xsl:apply-templates select="./rdp"/>
 		<xsl:apply-templates select="./odp"/>
 		<xsl:apply-templates select="./ddp"/>
@@ -151,7 +151,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Adresa trval&#233;ho pobytu v deň podania daňov&#233;ho priznania na &#250;zem&#237; Slovenskej republiky alebo v zahranič&#237;</xsl:text>
+		<xsl:text>Adresa trvalého pobytu v deň podania daňového priznania na území Slovenskej republiky alebo v zahraničí</xsl:text>
 		<xsl:apply-templates select="./ulica"/>
 		<xsl:apply-templates select="./cislo"/>
 		<xsl:apply-templates select="./psc"/>
@@ -174,7 +174,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>II. ODDIEL - &#218;DAJE O Z&#193;KONNOM Z&#193;STUPCOVI ALEBO DEDIČOVI ALEBO Z&#193;STUPCOVI ALEBO SPR&#193;VCOVI V KONKURZNOM KONAN&#205;, KTOR&#221; POD&#193;VA DAŇOV&#201; PRIZNANIE (ďalej len &quot;z&#225;stupca&quot;)</xsl:text>
+		<xsl:text>II. ODDIEL - ÚDAJE O ZÁKONNOM ZÁSTUPCOVI ALEBO DEDIČOVI ALEBO ZÁSTUPCOVI ALEBO SPRÁVCOVI V KONKURZNOM KONANÍ, KTORÝ PODÁVA DAŇOVÉ PRIZNANIE (ďalej len &quot;zástupca&quot;)</xsl:text>
 		<xsl:apply-templates select="./priezvisko"/>
 		<xsl:apply-templates select="./meno"/>
 		<xsl:apply-templates select="./titul"/>
@@ -262,6 +262,7 @@
 		<xsl:text>Ukončujem uplatňovanie osobitného spôsobu zahrnovania kurzových rozdielov do základu dane podľa § 17 ods. 17 zákona</xsl:text>
 		<xsl:apply-templates select="./ukoncujemUplatnovaniePar17ods17_ods1a2"/>
 		<xsl:apply-templates select="./ukoncujemUplatnovaniePar17ods17_ods3a4"/>
+		<xsl:apply-templates select="./zdanitelnePrijmyPar6ods1"/>
 		<xsl:apply-templates select="./tabulka1a"/>
 		<xsl:apply-templates select="./tabulka1b"/>
 		<xsl:apply-templates select="./r39"/>
@@ -294,7 +295,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Uplatnenie odpočtu výdavkov (nákladov) na výskum a vývoj podľa § 30c zákona a odpočtu výdavkov (nákladov) na investície podľa § 30e zákona na podporu športu podľa § 30ca zákona (vypĺňa sa aj príloha č. 1, resp. aj príloha č. 1b, resp. aj príloha č. 1c)</xsl:text>
+		<xsl:text>Uplatnenie odpočtu výdavkov (nákladov) na výskum a vývoj podľa § 30c zákona, na investície podľa § 30e zákona a na podporu športu podľa § 30ca zákona (vypĺňa sa aj príloha č. 1, resp. aj príloha č. 1b, resp. aj príloha č. 1c)</xsl:text>
 		<xsl:apply-templates select="./r56"/>
 		<xsl:apply-templates select="./r57"/>
 		<xsl:apply-templates select="./r58"/>
@@ -356,7 +357,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Výpočet dane zo základu dane zisteného podľa § 4 ods. 1 písm a) zákona uznanej na zápočet na tuzemskú daňovú povinnosť zo zaplatenej dane v zahraničí podľa zmluvy o zamedzení dvojitého zdanenia (§ 45 ods. 1 zákona)</xsl:text>
+		<xsl:text>Výpočet dane zo základu dane zisteného podľa § 4 ods. 1 písm. a) zákona uznanej na zápočet na tuzemskú daňovú povinnosť zo zaplatenej dane v zahraničí podľa zmluvy o zamedzení dvojitého zdanenia (§ 45 ods. 1 zákona)</xsl:text>
 		<xsl:apply-templates select="./r85"/>
 		<xsl:apply-templates select="./r86"/>
 		<xsl:apply-templates select="./r87"/>
@@ -383,7 +384,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Výpočet dane zo základu dane zisteného podľa § 4 ods. 1 písm b) zákona uznanej na zápočet na tuzemskú daňovú povinnosť zo zaplatenej dane v zahraničí podľa zmluvy o zamedzení dvojitého zdanenia (§ 45 ods. 1 zákona)</xsl:text>
+		<xsl:text>Výpočet dane zo základu dane zisteného podľa § 4 ods. 1 písm. b) zákona uznanej na zápočet na tuzemskú daňovú povinnosť zo zaplatenej dane v zahraničí podľa zmluvy o zamedzení dvojitého zdanenia (§ 45 ods. 1 zákona)</xsl:text>
 		<xsl:apply-templates select="./r100"/>
 		<xsl:apply-templates select="./r101"/>
 		<xsl:apply-templates select="./r102"/>
@@ -470,7 +471,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>XII. ODDIEL - VYHLÁSENIE o poukázaní podielu zaplatenej dane z príjmov fyzickej osoby podľa § 50 zákona</xsl:text>
+		<xsl:text>XII. ODDIEL - VYHLÁSENIE o poukázaní podielu zaplatenej dane z príjmov fyzickej osoby podľa § 50 a § 50aa zákona</xsl:text>
 		<xsl:apply-templates select="./r151"/>
 		<xsl:apply-templates select="./r152"/>
 		<xsl:apply-templates select="./r153"/>
@@ -485,7 +486,7 @@
 		<xsl:apply-templates select="./danovyPreplatokBonus"/>
 		<xsl:apply-templates select="./prilPar30cOdpocetVydavkov"/>
 		<xsl:apply-templates select="./pril1bPar30eVydavkyInvesticie"/>
-		<xsl:apply-templates select="./pril1cPar30caVydavkySport"/>
+		<xsl:apply-templates select="./pril1cPar30caVydavkySport[1]"/>
 		<xsl:apply-templates select="./pril2PodielyNaZisku"/>
 		<xsl:apply-templates select="./pril3VynosyZDlhopisov"/>
 		<xsl:apply-templates select="./socZdravPoistenie"/>
@@ -495,7 +496,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>&#218;daje o manželke (manželovi), ktor&#225;(&#253;) žije s daňovn&#237;kom v dom&#225;cnosti na uplatnenie nezdaniteľných častí základu dane</xsl:text>
+		<xsl:text>Údaje o manželke (manželovi), ktorá(ý) žije s daňovníkom v domácnosti na uplatnenie nezdaniteľnej časti základu dane</xsl:text>
 		<xsl:apply-templates select="./priezviskoMeno"/>
 		<xsl:apply-templates select="./rodneCislo"/>
 	</xsl:template>
@@ -564,13 +565,13 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Tabuľka č. 1 - prehľad pr&#237;jmov a v&#253;davkov podľa &#167; 6 z&#225;kona (vypĺňa sa, len ak daňovn&#237;k &#250;čtuje v s&#250;stave jednoduch&#233;ho &#250;čtovn&#237;ctva alebo uplatňuje v&#253;davky percentom z pr&#237;jmov, alebo vedie evidenciu podľa &#167; 6 ods. 11 z&#225;kona)</xsl:text>
+		<xsl:text>Tabuľka č. 1 - prehľad príjmov a výdavkov podľa § 6 zákona (vypĺňa sa, len ak daňovník účtuje v sústave jednoduchého účtovníctva alebo uplatňuje výdavky percentom z príjmov, alebo vedie evidenciu podľa § 6 ods. 11 zákona)</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>R. Druh príjmov podľa &#167; 6 zákona</xsl:text>
+		<xsl:text>R. Druh príjmov podľa § 6 zákona</xsl:text>
 		<xsl:apply-templates select="./t1r1"/>
 		<xsl:apply-templates select="./t1r2"/>
 		<xsl:apply-templates select="./t1r3"/>
@@ -591,7 +592,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>1 z poľnohospod&#225;rskej v&#253;roby, lesn&#233;ho a vodn&#233;ho hospod&#225;rstva / ods. 1 písm. a)</xsl:text>
+		<xsl:text>1 z poľnohospodárskej výroby, lesného a vodného hospodárstva / ods. 1 písm. a)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -611,7 +612,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>3 z podnikania vykon&#225;van&#233;ho podľa osobitn&#253;ch predpisov / ods. 1 písm. c)</xsl:text>
+		<xsl:text>3 z podnikania vykonávaného podľa osobitných predpisov / ods. 1 písm. c)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -621,7 +622,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>4 spoločn&#237;kov v. o. s. a komplement&#225;rov kom. spol. / ods. 1 písm. d)</xsl:text>
+		<xsl:text>4 spoločníkov v. o. s. a komplementárov kom. spol. / ods. 1 písm. d)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -641,7 +642,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>6 z činnost&#237;, ktor&#233; nie s&#250; živnosťou ani podnikan&#237;m /ods. 2 písm. b)</xsl:text>
+		<xsl:text>6 z činností, ktoré nie sú živnosťou ani podnikaním /ods. 2 písm. b)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -651,7 +652,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>7 znalcov a tlmočn&#237;kov za činnosť podľa osobitn&#233;ho predpisu /ods. 2 písm. c)</xsl:text>
+		<xsl:text>7 znalcov a tlmočníkov za činnosť podľa osobitného predpisu /ods. 2 písm. c)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -661,7 +662,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>8 z činnost&#237; sprostredkovateľov, ktor&#233; nie s&#250; živnosťou /ods. 2 písm. d)</xsl:text>
+		<xsl:text>8 z činností sprostredkovateľov, ktoré nie sú živnosťou /ods. 2 písm. d)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -671,7 +672,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>9 z činnosti športovca alebo športov&#233;ho odborn&#237;ka podľa osobitn&#233;ho predpisu vr&#225;tane pr&#237;jmov na z&#225;klade zmluvy o sponzorstve v športe /ods. 2 písm. e)</xsl:text>
+		<xsl:text>9 z činnosti športovca alebo športového odborníka podľa osobitného predpisu vrátane príjmov na základe zmluvy o sponzorstve v športe /ods. 2 písm. e)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -691,7 +692,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>11 z pren&#225;jmu nehnuteľnost&#237; /ods. 3</xsl:text>
+		<xsl:text>11 z prenájmu nehnuteľností /ods. 3</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -701,7 +702,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>12 z použitia diela a umeleck&#233;ho v&#253;konu, ak nepatria do pr&#237;jmov podľa &#167; 6 ods. 2 p&#237;sm. a) z&#225;kona uv&#225;dzan&#253;ch na r. 5 /ods. 4</xsl:text>
+		<xsl:text>12 z použitia diela a umeleckého výkonu, ak nepatria do príjmov podľa § 6 ods. 2 písm. a) zákona uvádzaných v r. 5 /ods. 4</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -721,7 +722,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Tabuľka č. 1a - &#218;daje daňovn&#237;ka s pr&#237;jmami z podnikania, z inej samostatnej z&#225;robkovej činnosti, z pren&#225;jmu a z použitia diela a umeleck&#233;ho v&#253;konu z daňovej evidencie podľa &#167; 6 ods. 11 z&#225;kona a daňovn&#237;ka s pr&#237;jmami z pren&#225;jmu a z použitia diela a umeleck&#233;ho v&#253;konu z &#250;čtovn&#237;ctva podľa &#167; 6 ods. 13 z&#225;kona</xsl:text>
+		<xsl:text>Tabuľka č. 1a - Údaje daňovníka s príjmami z podnikania, z inej samostatnej zárobkovej činnosti, z prenájmu a z použitia diela a umeleckého výkonu z daňovej evidencie podľa § 6 ods. 11 zákona a daňovníka s príjmami z prenájmu a z použitia diela a umeleckého výkonu z účtovníctva podľa § 6 ods. 13 zákona</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -740,7 +741,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>1 Zostatkov&#225; cena hmotn&#233;ho majetku zaraden&#233;ho do obchodn&#233;ho majetku</xsl:text>
+		<xsl:text>1 Zostatková cena hmotného majetku zaradeného do obchodného majetku</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -750,7 +751,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>2 Zostatkov&#225; cena nehmotn&#233;ho majetku zaraden&#233;ho do obchodn&#233;ho majetku</xsl:text>
+		<xsl:text>2 Zostatková cena nehmotného majetku zaradeného do obchodného majetku</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -760,7 +761,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>3 Z&#225;soby</xsl:text>
+		<xsl:text>3 Zásoby</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -770,7 +771,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>4 Pohľad&#225;vky</xsl:text>
+		<xsl:text>4 Pohľadávky</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -780,7 +781,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>5 Z&#225;v&#228;zky</xsl:text>
+		<xsl:text>5 Záväzky</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -800,7 +801,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Tabuľka č. 1b - &#218;daje daňovn&#237;ka s pr&#237;jmami z podnikania, z inej samostatnej z&#225;robkovej činnosti, z použitia diela a umeleck&#233;ho v&#253;konu z evidencie, ktor&#250; vedie podľa &#167; 6 ods. 10 z&#225;kona, ak uplatňuje v&#253;davky percentom z pr&#237;jmov</xsl:text>
+		<xsl:text>Tabuľka č. 1b - Údaje daňovníka s príjmami z podnikania, z inej samostatnej zárobkovej činnosti, z použitia diela a umeleckého výkonu z evidencie, ktorú vedie podľa § 6 ods. 10 zákona, ak uplatňuje výdavky percentom z príjmov</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -886,7 +887,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>51 Uplatnenie daňovej straty vykázanej za rok 2020, najviac do sumy uvedenej v r. 4 stĺpec 47, maximálne však do sumy uvedenej v r. 45: </xsl:text>
+			<xsl:text>51 Uplatnenie daňovej straty vykázanej za rok 2021, najviac do sumy uvedenej v r. 4 stĺpec 47, maximálne však do sumy uvedenej v r. 45: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -900,7 +901,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>52 Uplatnenie daňovej straty vykázanej za rok 2021, najviac do sumy uvedenej v r. 4 stĺpec 48, maximálne však do sumy zodpovedajúcej kladnému rozdielu súm uvedených v r. 45 a r. 51 : </xsl:text>
+			<xsl:text>52 Uplatnenie daňovej straty vykázanej za rok 2022, najviac do sumy uvedenej v r. 4 stĺpec 48, maximálne však do sumy zodpovedajúcej kladnému rozdielu súm uvedených v r. 45 a r. 51 : </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -913,13 +914,13 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Tabuľka č. 2 - prehľad pr&#237;jmov a v&#253;davkov podľa &#167; 7 z&#225;kona</xsl:text>
+		<xsl:text>Tabuľka č. 2 - prehľad príjmov a výdavkov podľa § 7 zákona</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>R. Druh príjmov podľa &#167; 7 zákona</xsl:text>
+		<xsl:text>R. Druh príjmov podľa § 7 zákona</xsl:text>
 		<xsl:apply-templates select="./t2r1"/>
 		<xsl:apply-templates select="./t2r2"/>
 		<xsl:apply-templates select="./t2r3"/>
@@ -939,7 +940,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>1 &#250;roky a ostatn&#233; v&#253;nosy z cenn&#253;ch papierov /ods. 1 písm. a)</xsl:text>
+		<xsl:text>1 úroky a ostatné výnosy z cenných papierov /ods. 1 písm. a)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -949,7 +950,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>2 &#250;roky, v&#253;hry a in&#233; v&#253;nosy z vkladov na vkladn&#253;ch knižk&#225;ch, z peňažn&#253;ch prostriedkov na vkladovom &#250;čte, na &#250;čte stavebn&#233;ho sporiteľa a z bežn&#233;ho &#250;čtu okrem &#250;rokov uveden&#253;ch v &#167; 6 ods. 5 p&#237;sm. b) z&#225;kona /ods. 1 písm. b)</xsl:text>
+		<xsl:text>2 úroky, výhry a iné výnosy z vkladov na vkladných knižkách, z peňažných prostriedkov na vkladovom účte, na účte stavebného sporiteľa a z bežného účtu okrem úrokov uvedených v § 6 ods. 5 písm. b) zákona /ods. 1 písm. b)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -959,7 +960,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>3 &#250;roky a in&#233; v&#253;nosy z poskytnut&#253;ch &#250;verov a p&#244;žičiek a &#250;roky z hodnoty splaten&#233;ho vkladu v dohodnutej v&#253;ške spoločn&#237;kov verejn&#253;ch obchodn&#253;ch spoločnost&#237; /ods. 1 písm. c)</xsl:text>
+		<xsl:text>3 úroky a iné výnosy z poskytnutých úverov a pôžičiek a úroky z hodnoty splateného vkladu v dohodnutej výške spoločníkov verejných obchodných spoločností /ods. 1 písm. c)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -979,7 +980,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>5 plnenia z poistenia pre pr&#237;pad dožitia určit&#233;ho veku; jednorazov&#233; vyrovnanie alebo odbytn&#233; vypl&#225;can&#233; v pr&#237;pade poistenia os&#244;b pri predčasnom skončen&#237; poistenia /ods. 1 písm. e)</xsl:text>
+		<xsl:text>5 plnenia z poistenia pre prípad dožitia určitého veku; jednorazové vyrovnanie alebo odbytné vyplácané v prípade poistenia osôb pri predčasnom skončení poistenia /ods. 1 písm. e)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -989,7 +990,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>6 v&#253;nosy zo zmeniek okrem pr&#237;jmov z ich predaja /ods. 1 písm. f)</xsl:text>
+		<xsl:text>6 výnosy zo zmeniek okrem príjmov z ich predaja /ods. 1 písm. f)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -999,7 +1000,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>7 pr&#237;jmy z podielov&#253;ch listov dosiahnut&#233; z ich vyplatenia (vr&#225;tenia) /ods. 1 písm. g)</xsl:text>
+		<xsl:text>7 príjmy z podielových listov dosiahnuté z ich vyplatenia (vrátenia) /ods. 1 písm. g)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1009,7 +1010,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>8 v&#253;nosy zo št&#225;tnych dlhopisov a št&#225;tnych pokladničn&#253;ch pouk&#225;žok /ods. 1 písm. h)</xsl:text>
+		<xsl:text>8 výnosy zo štátnych dlhopisov a štátnych pokladničných poukážok /ods. 1 písm. h)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1019,7 +1020,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>9 v&#253;nos, ktor&#253; vznik&#225; pri splatnosti cenn&#233;ho papiera z rozdielu medzi menovitou hodnotou cenn&#233;ho papiera a emisn&#253;m kurzom pri jeho vydan&#237; /ods. 2</xsl:text>
+		<xsl:text>9 výnos, ktorý vzniká pri splatnosti cenného papiera z rozdielu medzi menovitou hodnotou cenného papiera a emisným kurzom pri jeho vydaní /ods. 2</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1029,7 +1030,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>10 rozdiel medzi menovitou hodnotou dlhopisu alebo pokladničnej pouk&#225;žky a nižšou obstar&#225;vacou cenou /ods. 3</xsl:text>
+		<xsl:text>10 rozdiel medzi menovitou hodnotou dlhopisu alebo pokladničnej poukážky a nižšou obstarávacou cenou /ods. 3</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1049,7 +1050,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>12 pr&#237;jmy dosiahnut&#233; z vyplatenia (vr&#225;tenia) podielov&#253;ch listov obstaran&#253;ch do 31. decembra 2003, na ktor&#233; sa uplatňuje oslobodenie od dane podľa &#167; 52b ods. 11 zákona v s&#250;lade s &#167; 52 ods. 20 z&#225;kona</xsl:text>
+		<xsl:text>12 príjmy dosiahnuté z vyplatenia (vrátenia) podielových listov obstaraných do 31. decembra 2003, na ktoré sa uplatňuje oslobodenie od dane podľa § 52b ods. 11 zákona v súlade s § 52 ods. 20 zákona</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 	</xsl:template>
 	<xsl:template match="/dokument/telo/tabulka3">
@@ -1057,13 +1058,13 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Tabuľka č. 3 - prehľad pr&#237;jmov a v&#253;davkov podľa &#167; 8 z&#225;kona</xsl:text>
+		<xsl:text>Tabuľka č. 3 - prehľad príjmov podľa § 8 zákona</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>R. Druh príjmov podľa &#167; 8 z&#225;kona</xsl:text>
+		<xsl:text>R. Druh príjmov podľa § 8 zákona</xsl:text>
 		<xsl:apply-templates select="./t3r1"/>
 		<xsl:apply-templates select="./t3r2"/>
 		<xsl:apply-templates select="./t3r3"/>
@@ -1100,7 +1101,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>2 z prevodu vlastn&#237;ctva nehnuteľnost&#237; /ods. 1 písm. b)</xsl:text>
+		<xsl:text>2 z prevodu vlastníctva nehnuteľností /ods. 1 písm. b)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1110,7 +1111,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>3 z predaja hnuteľn&#253;ch vec&#237; /ods. 1 písm. c)</xsl:text>
+		<xsl:text>3 z predaja hnuteľných vecí /ods. 1 písm. c)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1120,7 +1121,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>4 z prevodu opci&#237; /ods. 1 písm. d)</xsl:text>
+		<xsl:text>4 z prevodu opcií /ods. 1 písm. d)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1130,7 +1131,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>5 z prevodu cenn&#253;ch papierov /ods. 1 písm. e)</xsl:text>
+		<xsl:text>5 z prevodu cenných papierov /ods. 1 písm. e)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1140,7 +1141,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>6 z prevodu &#250;časti (podielu) na s. r. o., kom. spol. alebo z prevodu člensk&#253;ch pr&#225;v družstva /ods. 1 písm. f)</xsl:text>
+		<xsl:text>6 z prevodu účasti (podielu) na s. r. o., kom. spol. alebo z prevodu členských práv družstva /ods. 1 písm. f)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1150,7 +1151,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>7 zo zdeden&#253;ch pr&#225;v z priemyseln&#233;ho a in&#233;ho duševn&#233;ho vlastn&#237;ctva vr&#225;tane autorsk&#253;ch pr&#225;v a pr&#225;v pr&#237;buzn&#253;ch autorsk&#233;mu pr&#225;vu /ods. 1 písm. g)</xsl:text>
+		<xsl:text>7 zo zdedených práv z priemyselného a iného duševného vlastníctva vrátane autorských práv a práv príbuzných autorskému právu /ods. 1 písm. g)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1160,7 +1161,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>8 d&#244;chodky a podobn&#233; opakuj&#250;ce sa požitky /ods. 1 písm. h)</xsl:text>
+		<xsl:text>8 dôchodky a podobné opakujúce sa požitky /ods. 1 písm. h)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1170,7 +1171,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>9 v&#253;hry a ceny /ods. 1 písm. i) a j)</xsl:text>
+		<xsl:text>9 výhry a ceny /ods. 1 písm. i) a j)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1180,7 +1181,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>10 pr&#237;jmy z deriv&#225;tov&#253;ch oper&#225;ci&#237; /ods. 1 písm. k)</xsl:text>
+		<xsl:text>10 príjmy z derivátových operácií /ods. 1 písm. k)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1190,7 +1191,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>11 peňažn&#233; plnenie a nepeňažn&#233; plnenie prijat&#233; pri v&#253;kone klinick&#233;ho sk&#250;šania /ods. 1 písm. l)</xsl:text>
+		<xsl:text>11 peňažné plnenie a nepeňažné plnenie prijaté pri výkone klinického skúšania /ods. 1 písm. l)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1200,7 +1201,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>12 n&#225;hrada nemajetkovej ujmy, okrem n&#225;hrady nemajetkovej ujmy, ktor&#225; bola sp&#244;soben&#225; trestn&#253;m činom /ods. 1 písm. n)</xsl:text>
+		<xsl:text>12 náhrada nemajetkovej ujmy, okrem náhrady nemajetkovej ujmy, ktorá bola spôsobená trestným činom /ods. 1 písm. n)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1210,7 +1211,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>13 na z&#225;klade zmluvy o sponzorstve v športe, prijat&#233; športovcom podľa osobitn&#233;ho predpisu /ods. 1 písm. p)</xsl:text>
+		<xsl:text>13 príjmy na základe zmluvy o sponzorstve v športe, prijaté športovcom alebo športovým odborníkom /ods. 1 písm. p)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1220,7 +1221,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>14 n&#225;hrada za stratu času dobrovoľn&#237;ka zap&#237;san&#233;ho v informačnom syst&#233;me športu podľa osobitn&#233;ho predpisu /ods. 1 písm. r)</xsl:text>
+		<xsl:text>14 náhrada za stratu času dobrovoľníka zapísaného v informačnom systéme športu podľa osobitného predpisu /ods. 1 písm. r)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1240,7 +1241,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>16 príjmy z predaja kryptoaktíva</xsl:text>
+		<xsl:text>16 príjmy z predaja kryptoaktíva /ods. 1 písm. t)</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1250,7 +1251,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>17 in&#233;</xsl:text>
+		<xsl:text>17 iné</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 		<xsl:apply-templates select="./s2"/>
 	</xsl:template>
@@ -1260,7 +1261,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>18 kladn&#253; rozdiel medzi vyššou hodnotou nepeňažn&#233;ho vkladu započ&#237;tanou na vklad spoločn&#237;ka a hodnotou vkladan&#233;ho majetku /ods. 2</xsl:text>
+		<xsl:text>18 kladný rozdiel medzi vyššou hodnotou nepeňažného vkladu započítanou na vklad spoločníka a hodnotou vkladaného majetku /ods. 2</xsl:text>
 		<xsl:apply-templates select="./s1"/>
 	</xsl:template>
 	<xsl:template match="/dokument/telo/tabulka3/t3r19">
@@ -1278,11 +1279,11 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>151 &#218;DAJE O PRIJ&#205;MATEĽOVI</xsl:text>
-		<xsl:apply-templates select="./ico"/>
-		<xsl:apply-templates select="./splnam3per"/>
+		<xsl:text>151 ÚDAJE O PRIJÍMATEĽOVI</xsl:text>
 		<xsl:apply-templates select="./neuplatnujemPar50"/>
+		<xsl:apply-templates select="./ico"/>
 		<xsl:apply-templates select="./obchodneMeno"/>
+		<xsl:apply-templates select="./splnam3per"/>
 		<xsl:apply-templates select="./suhlasSoZaslanim"/>
 	</xsl:template>
 	<xsl:template match="/dokument/telo/r153">
@@ -1309,7 +1310,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Údaje o príjmoch a výdavkoch dosahovaných daňovníkom s neobmedzenou daňovou povinnosťou zo zdrojov v zahraničí, ktoré sú súčasťou základu dane, osobitného základu dane podľa § 7a 51e zákona</xsl:text>
+		<xsl:text>Údaje o príjmoch a výdavkoch dosahovaných daňovníkom s neobmedzenou daňovou povinnosťou zo zdrojov v zahraničí, ktoré sú súčasťou základu dane, osobitného základu dane podľa § 7, § 51e a § 51ea zákona</xsl:text>
 		<xsl:apply-templates select="./kodStatu"/>
 		<xsl:apply-templates select="./druhPrimuPar"/>
 		<xsl:apply-templates select="./druhPrimuOds"/>
@@ -1325,7 +1326,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Uplatňujem pr&#237;spevok na rekre&#225;ciu podľa &#167; 19 ods. 2 p&#237;sm. w) z&#225;kona: </xsl:text>
+			<xsl:text>Uplatňujem príspevok na rekreáciu podľa § 19 ods. 2 písm. w) zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -1340,7 +1341,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška pr&#237;spevku na rekre&#225;ciu: </xsl:text>
+			<xsl:text>Výška príspevku na rekreáciu: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -1353,7 +1354,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>XIV. ODDIEL - ŽIADOSŤ O VR&#193;TENIE DAŇOV&#201;HO PREPLATKU ALEBO O VYPLATENIE DAŇOV&#201;HO BONUSU</xsl:text>
+		<xsl:text>XIV. ODDIEL - ŽIADOSŤ O VRÁTENIE DAŇOVÉHO PREPLATKU ALEBO O VYPLATENIE DAŇOVÉHO BONUSU</xsl:text>
 		<xsl:apply-templates select="./vyplatitDanovyBonus"/>
 		<xsl:apply-templates select="./vyplatitDanovyBonusUroky"/>
 		<xsl:apply-templates select="./vratitDanPreplatok"/>
@@ -1366,7 +1367,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Sp&#244;sob platby</xsl:text>
+		<xsl:text>Spôsob platby</xsl:text>
 		<xsl:apply-templates select="./poukazka"/>
 		<xsl:apply-templates select="./ucet"/>
 		<xsl:apply-templates select="./ucetZahranicie"/>
@@ -1376,7 +1377,7 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>Bankov&#253; &#250;čet</xsl:text>
+		<xsl:text>Bankový účet</xsl:text>
 		<xsl:apply-templates select="./IBAN"/>
 	</xsl:template>
 	<xsl:template match="/dokument/telo/prilPar30cOdpocetVydavkov">
@@ -1384,7 +1385,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>PR&#205;LOHA č. 1 - Odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj a &#250;daje o projektoch v&#253;skumu a v&#253;voja podľa &#167; 30c z&#225;kona</xsl:text>
+		<xsl:text>PRÍLOHA č. 1 - Odpočet výdavkov (nákladov) na výskum a vývoj a údaje o projektoch výskumu a vývoja podľa § 30c zákona</xsl:text>
 		<xsl:apply-templates select="./projektCislo"/>
 		<xsl:apply-templates select="./pocetProjektov"/>
 		<xsl:apply-templates select="./datumRealizacie"/>
@@ -1460,7 +1461,7 @@
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
-		<xsl:text>PR&#205;LOHA č. 1b - Evidencia a odpočet výdavkov (nákladov) na investície podľa § 30e zákona</xsl:text>
+		<xsl:text>PRÍLOHA č. 1b - Evidencia a odpočet výdavkov (nákladov) na investície podľa § 30e zákona</xsl:text>
 		<xsl:apply-templates select="./r01"/>
 		<xsl:apply-templates select="./r02"/>
 		<xsl:apply-templates select="./r03"/>
@@ -1701,16 +1702,57 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>PRÍLOHA č. 1c - Odpočet výdavkov (nákladov) na podporu športu podľa § 30ca zákona</xsl:text>
-		<xsl:apply-templates select="./r01"/>
-		<xsl:apply-templates select="./r02"/>
-		<xsl:apply-templates select="./r03"/>
-		<xsl:apply-templates select="./r04"/>
-		<xsl:apply-templates select="./r05"/>
-		<xsl:apply-templates select="./r06"/>
-		<xsl:apply-templates select="./r07"/>
-		<xsl:apply-templates select="./r08"/>
+		<xsl:apply-templates select="./VydavkySport/r01"/>
+		<xsl:apply-templates select="./VydavkySport/r02"/>
+		<xsl:apply-templates select="./VydavkySport/r03"/>
+		<xsl:apply-templates select="./VydavkySport/r04"/>
+		<xsl:apply-templates select="./VydavkySport/r05"/>
+		<xsl:apply-templates select="./VydavkySport/r06"/>
+		<xsl:apply-templates select="./VydavkySport/r07"/>
+		<xsl:apply-templates select="./VydavkySport/r08"/>
+		<xsl:apply-templates select="../pril1cPar30caVydavkySport/sportOrganizacia"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r01">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/sportOrganizacia">
+		<xsl:if test="normalize-space(datumZaciatku) != '' or normalize-space(ico) != '' or normalize-space(nazov) != '' or normalize-space(adresa/ulica) != '' or normalize-space(adresa/cislo) != '' or normalize-space(adresa/psc) != '' or normalize-space(adresa/obec) != ''">
+			<xsl:text>&#xA;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>Údaje o športovej organizácii, ktorej bolo poskytnuté plnenie podľa § 30ca ods. 7 zákona</xsl:text>
+			<xsl:if test="normalize-space(datumZaciatku) != ''">
+				<xsl:text>&#xA;&#09;&#09;&#09;&#09;Dátum začiatku realizácie podpory športu: </xsl:text>
+				<xsl:value-of select="normalize-space(datumZaciatku)"/>
+			</xsl:if>
+			<xsl:if test="normalize-space(ico) != ''">
+				<xsl:text>&#xA;&#09;&#09;&#09;&#09;IČO: </xsl:text>
+				<xsl:value-of select="normalize-space(ico)"/>
+			</xsl:if>
+			<xsl:if test="normalize-space(nazov) != ''">
+				<xsl:text>&#xA;&#09;&#09;&#09;&#09;Názov športovej organizácie: </xsl:text>
+				<xsl:value-of select="normalize-space(nazov)"/>
+			</xsl:if>
+			<xsl:if test="normalize-space(adresa/ulica) != '' or normalize-space(adresa/cislo) != '' or normalize-space(adresa/psc) != '' or normalize-space(adresa/obec) != ''">
+				<xsl:text>&#xA;&#09;&#09;&#09;&#09;Adresa sídla</xsl:text>
+				<xsl:if test="normalize-space(adresa/ulica) != ''">
+					<xsl:text>&#xA;&#09;&#09;&#09;&#09;&#09;Ulica: </xsl:text>
+					<xsl:value-of select="normalize-space(adresa/ulica)"/>
+				</xsl:if>
+				<xsl:if test="normalize-space(adresa/cislo) != ''">
+					<xsl:text>&#xA;&#09;&#09;&#09;&#09;&#09;Súpisné/orientačné číslo: </xsl:text>
+					<xsl:value-of select="normalize-space(adresa/cislo)"/>
+				</xsl:if>
+				<xsl:if test="normalize-space(adresa/psc) != ''">
+					<xsl:text>&#xA;&#09;&#09;&#09;&#09;&#09;PSČ: </xsl:text>
+					<xsl:value-of select="normalize-space(adresa/psc)"/>
+				</xsl:if>
+				<xsl:if test="normalize-space(adresa/obec) != ''">
+					<xsl:text>&#xA;&#09;&#09;&#09;&#09;&#09;Obec: </xsl:text>
+					<xsl:value-of select="normalize-space(adresa/obec)"/>
+				</xsl:if>
+			</xsl:if>
+		</xsl:if>
+	</xsl:template>
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r01">
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -1721,7 +1763,7 @@
 		<xsl:apply-templates select="./s02"/>
 		<xsl:apply-templates select="./s03"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r02">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r02">
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -1732,7 +1774,7 @@
 		<xsl:apply-templates select="./s02"/>
 		<xsl:apply-templates select="./s03"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r03">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r03">
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -1743,7 +1785,7 @@
 		<xsl:apply-templates select="./s02"/>
 		<xsl:apply-templates select="./s03"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r04">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r04">
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -1754,7 +1796,7 @@
 		<xsl:apply-templates select="./s02"/>
 		<xsl:apply-templates select="./s03"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r05">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r05">
 		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -1765,7 +1807,7 @@
 		<xsl:apply-templates select="./s02"/>
 		<xsl:apply-templates select="./s03"/>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r06">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r06">
 		<xsl:if test="./text()">
 			<xsl:text>&#xA;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
@@ -1779,13 +1821,13 @@
 			</xsl:call-template>
 		</xsl:if>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r07">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r07">
 		<xsl:if test="./text()">
 			<xsl:text>&#xA;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>7 Odpočet podľa § 30ca ods. 2 zákona : </xsl:text>
+			<xsl:text>7 Odpočet podľa § 30ca ods. 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -1793,7 +1835,7 @@
 			</xsl:call-template>
 		</xsl:if>
 	</xsl:template>
-	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/r08">
+	<xsl:template match="/dokument/telo/pril1cPar30caVydavkySport/VydavkySport/r08">
 		<xsl:if test="./text()">
 			<xsl:text>&#xA;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
@@ -2002,6 +2044,11 @@
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>PRÍLOHA č. 3 - Výnosy (príjmy) zo štátnych dlhopisov a štátnych pokladničných poukážok, ktoré sú súčasťou osobitného základu dane podľa § 51ea zákona</xsl:text>
 		<xsl:text>&#xA;</xsl:text>
+		<xsl:text>&#xA;</xsl:text>
+		<xsl:text>&#09;</xsl:text>
+		<xsl:text>&#09;</xsl:text>
+		<xsl:text>Výnosy (príjmy) zo štátnych dlhopisov a štátnych pokladničných poukážok, ktoré sú súčasťou osobitného základu dane podľa § 51ea zákona, ak sú vyplácané zo štátnych dlhopisov a štátnych pokladničných poukážok, výnosy (príjmy) vyplácané z dlhopisov a pokladničných poukážok vydaných iným členským štátom Európskej únie alebo štátom, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore, okrem výnosov (príjmov) vyplácaných daňovníkovi podľa § 43 ods. 3 písm. i) a v) zákona.</xsl:text>
+		<xsl:text>&#xA;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
 		<xsl:text>&#09;</xsl:text>
@@ -2099,7 +2146,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>daňov&#233; priznanie: </xsl:text>
+			<xsl:text>daňové priznanie: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2113,7 +2160,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>opravn&#233; daňov&#233; priznanie: </xsl:text>
+			<xsl:text>opravné daňové priznanie: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2127,7 +2174,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>dodatočn&#233; daňov&#233; priznanie: </xsl:text>
+			<xsl:text>dodatočné daňové priznanie: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2155,7 +2202,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>D&#225;tum zistenia skutočnosti na podanie dodatočn&#233;ho daňov&#233;ho priznania: </xsl:text>
+			<xsl:text>Dátum zistenia skutočnosti na podanie dodatočného daňového priznania: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2241,7 +2288,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>08 - S&#250;pisn&#233;/orientačn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>08 - Súpisné/orientačné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2286,7 +2333,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>11 - Št&#225;t: </xsl:text>
+			<xsl:text>11 - Štát: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2316,7 +2363,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>15 - S&#250;pisn&#233;/orientačn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>15 - Súpisné/orientačné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2421,7 +2468,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>21 - Rodn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>21 - Rodné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2451,7 +2498,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>23 - S&#250;pisn&#233;/orientačn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>23 - Súpisné/orientačné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2496,7 +2543,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>26 - Št&#225;t: </xsl:text>
+			<xsl:text>26 - Štát: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2510,7 +2557,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>27 - Telef&#243;nne č&#237;slo: </xsl:text>
+			<xsl:text>27 - Telefónne číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2524,7 +2571,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>28 - Emailov&#225; adresa: </xsl:text>
+			<xsl:text>28 - Emailová adresa: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2537,7 +2584,7 @@
 			<xsl:text>&#xA;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>02 - D&#225;tum narodenia: </xsl:text>
+			<xsl:text>02 - Dátum narodenia: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2601,13 +2648,13 @@
 			</xsl:call-template>
 		</xsl:if>
 	</xsl:template>
-	<xsl:template match="/dokument/hlavicka/prepojeniePar2">
+	<xsl:template match="/dokument/hlavicka/kontrolaPar2">
 		<xsl:if test="./text()">
 			<xsl:text>&#xA;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>13 - Ekonomick&#233;, person&#225;lne alebo in&#233; prepojenie podľa &#167; 2 p&#237;sm. n) z&#225;kona: </xsl:text>
+			<xsl:text>13 - Daňovník realizoval kontrolované transakcie alebo skupinu kontrolovaných transakcií podľa § 2 písm. ab) zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2626,7 +2673,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>29 Poberal (a) som na začiatku zdaňovacieho obdobia d&#244;chodok (ky) uveden&#253; (&#233;) v &#167; 11 ods. 6 z&#225;kona alebo mi bol tento (tieto) d&#244;chodok (ky) priznan&#253; (&#233;) sp&#228;tne k začiatku pr&#237;slušn&#233;ho zdaňovacieho obdobia (vypĺňa sa, len ak daňovn&#237;k bol poberateľom d&#244;chodku uveden&#233;ho v &#167; 11 ods. 6 z&#225;kona na začiatku zdaňovacieho obdobia alebo mu tento d&#244;chodok bol priznan&#253; sp&#228;tne k začiatku pr&#237;slušn&#233;ho zdaňovacieho obdobia): </xsl:text>
+			<xsl:text>29 Poberal (a) som na začiatku zdaňovacieho obdobia dôchodok (ky) uvedený (é) v § 11 ods. 6 zákona alebo mi bol tento (tieto) dôchodok (ky) priznaný (é) spätne k začiatku príslušného zdaňovacieho obdobia (vypĺňa sa, len ak daňovník bol poberateľom dôchodku uvedeného v § 11 ods. 6 zákona na začiatku zdaňovacieho obdobia alebo mu tento dôchodok bol priznaný spätne k začiatku príslušného zdaňovacieho obdobia): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2640,7 +2687,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>30 &#218;hrnn&#225; suma d&#244;chodku (ov) uveden&#233;ho (n&#253;ch) v &#167; 11 ods. 6 z&#225;kona za zdaňovacie obdobie (v eur&#225;ch): </xsl:text>
+			<xsl:text>30 Úhrnná suma dôchodku (ov) uvedeného (ných) v § 11 ods. 6 zákona za zdaňovacie obdobie (v eurách): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2670,7 +2717,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Rodn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>Rodné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2685,7 +2732,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>32 uplatňujem nezdaniteľn&#250; časť z&#225;kladu dane na manželku (manžela) podľa &#167; 11 ods. 3 z&#225;kona: </xsl:text>
+			<xsl:text>32 uplatňujem nezdaniteľnú časť základu dane na manželku (manžela) podľa § 11 ods. 3 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2701,7 +2748,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Vlastn&#233; pr&#237;jmy (v eur&#225;ch): </xsl:text>
+			<xsl:text>Vlastné príjmy (v eurách): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -2749,7 +2796,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Rodn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>Rodné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3029,7 +3076,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Rodn&#233; č&#237;slo: </xsl:text>
+			<xsl:text>Rodné číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3438,7 +3485,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>37 &#218;hrn povinn&#233;ho poistn&#233;ho (&#167; 5 ods. 8 z&#225;kona): </xsl:text>
+			<xsl:text>37 Úhrn povinného poistného (§ 5 ods. 8 zákona): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3452,7 +3499,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>38 Z&#225;klad dane (čiastkov&#253; z&#225;klad dane) (r. 36 - r. 37): </xsl:text>
+			<xsl:text>38 Základ dane (čiastkový základ dane) (r. 36 - r. 37): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3468,7 +3515,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3484,7 +3531,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3500,7 +3547,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3516,7 +3563,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3532,7 +3579,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3548,7 +3595,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3564,7 +3611,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3580,7 +3627,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3596,7 +3643,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3612,7 +3659,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3628,7 +3675,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3644,7 +3691,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3660,7 +3707,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3676,7 +3723,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3692,7 +3739,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3708,7 +3755,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3724,7 +3771,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3740,7 +3787,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3756,7 +3803,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3772,7 +3819,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3788,7 +3835,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3804,7 +3851,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3820,7 +3867,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3836,7 +3883,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3852,7 +3899,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3868,7 +3915,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3882,7 +3929,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Spĺňam podmienky pre  mikrodaňovn&#237;ka podľa § 2 písm. w) z&#225;kona pri pr&#237;jmoch podľa &#167; 6 ods. 1 a 2 z&#225;kona a uplatňujem si výhody z toho plynúce určené v zákone: </xsl:text>
+			<xsl:text>Spĺňam podmienky pre  mikrodaňovníka podľa § 2 písm. w) zákona pri príjmoch podľa § 6 ods. 1 a 2 zákona a uplatňujem si výhody z toho plynúce určené v zákone: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3897,7 +3944,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 1 a 2 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 1 a 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3912,7 +3959,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 3 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 3 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3927,7 +3974,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 4 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 4 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3942,7 +3989,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 1 a 2 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 1 a 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3957,7 +4004,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 4 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 4 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3971,7 +4018,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Preuk&#225;zateľne zaplaten&#233; poistn&#233; z pr&#237;jmov podľa &#167; 6 ods. 1 a 2 z&#225;kona: </xsl:text>
+			<xsl:text>Preukázateľne zaplatené poistné z príjmov podľa § 6 ods. 1 a 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -3986,7 +4033,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 1 a 2 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 1 a 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4001,7 +4048,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 3 a 4 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 3 a 4 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4016,7 +4063,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 1 a 2 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 1 a 2 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4031,12 +4078,22 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pri pr&#237;jmoch podľa &#167; 6 ods. 3 a 4 z&#225;kona: </xsl:text>
+			<xsl:text>Pri príjmoch podľa § 6 ods. 3 a 4 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
 				<xsl:with-param name="by" select="'&#13;&#10;&#09;&#09;'" />
 			</xsl:call-template>
+		</xsl:if>
+	</xsl:template>
+	<xsl:template match="/dokument/telo/zdanitelnePrijmyPar6ods1">
+		<xsl:if test="normalize-space(.) != ''">
+			<xsl:text>&#xA;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>&#09;</xsl:text>
+			<xsl:text>Zdaniteľné príjmy z podnikania podľa § 6 ods. 1 zákona, vypĺňa aj daňovník, ktorý vedie podvojné účtovníctvo: </xsl:text>
+			<xsl:value-of select="normalize-space(.)"/>
 		</xsl:if>
 	</xsl:template>
 	<xsl:template match="/dokument/telo/tabulka1a/t1r1/s1">
@@ -4301,7 +4358,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>39 Pr&#237;jmy z tabuľky č. 1, stĺ. 1, r. 10: </xsl:text>
+			<xsl:text>39 Príjmy z tabuľky č. 1, stĺ. 1, r. 10: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4315,7 +4372,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>40 V&#253;davky z tabuľky č. 1, stĺ. 2, r. 10: </xsl:text>
+			<xsl:text>40 Výdavky z tabuľky č. 1, stĺ. 2, r. 10: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4329,7 +4386,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>41 Z&#225;klad dane (kladn&#253; rozdiel r. 39 a r. 40); v&#253;sledok hospod&#225;renia (zisk): </xsl:text>
+			<xsl:text>41 Základ dane (kladný rozdiel r. 39 a r. 40); výsledok hospodárenia (zisk): +</xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4343,7 +4400,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>42 Strata (z&#225;porn&#253; rozdiel r. 39 a r. 40); v&#253;sledok hospod&#225;renia (strata): -</xsl:text>
+			<xsl:text>42 Strata (záporný rozdiel r. 39 a r. 40); výsledok hospodárenia (strata): -</xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4357,7 +4414,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>43 Položky zvyšuj&#250;ce z&#225;klad dane (znižuj&#250;ce stratu) (&#167; 17 až &#167; 17b , &#167; 17d, &#167; 19 ods. 3 p&#237;sm. n) a &#167; 21 ods. 1 p&#237;sm. h) tret&#237; bod z&#225;kona): </xsl:text>
+			<xsl:text>43 Položky zvyšujúce základ dane (znižujúce stratu) (§ 17 až § 17b , § 17d, § 19 ods. 3 písm. n) a § 21 ods. 1 písm. h) tretí bod zákona): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4371,7 +4428,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>44 Položky znižuj&#250;ce z&#225;klad dane (zvyšuj&#250;ce stratu) (&#167;17 až &#167; 17b a &#167; 17d z&#225;kona): </xsl:text>
+			<xsl:text>44 Položky znižujúce základ dane (zvyšujúce stratu) (§17 až § 17b a § 17d zákona): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4660,7 +4717,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>3 Suma daňovej straty odpočítaná v predchádzajúcom zdaňovacom období: </xsl:text>
+			<xsl:text>3 Suma daňovej straty odpočítaná v predchádzajúcich zdaňovacích obdobiach: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4743,7 +4800,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>53 Uplatnenie daňovej straty vykázanej za rok 2022, najviac do sumy uvedenej v r. 4 stĺpec 49, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r.45 a súm na (r. 51+ r.52): </xsl:text>
+			<xsl:text>53 Uplatnenie daňovej straty vykázanej za rok 2023, najviac do sumy uvedenej v r. 4 stĺpec 49, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r.45 a súm na (r. 51+ r.52): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4757,7 +4814,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>54 Uplatnenie daňovej straty vykázanej za rok 2023, najviac do sumy uvedenej v r. 4 stĺpec 50, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r. 45 a súm na (r.51 + r. 52 + r.53): </xsl:text>
+			<xsl:text>54 Uplatnenie daňovej straty vykázanej za rok 2024, najviac do sumy uvedenej v r. 4 stĺpec 50, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r. 45 a súm na (r.51 + r. 52 + r.53): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4771,7 +4828,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>54a Uplatnenie daňovej straty vykázanej za rok 2024, najviac do sumy uvedenej v r. 4 stĺpec 50a, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r. 45 a súm na (r. 51 + r. 52 + r. 53 + r. 54): </xsl:text>
+			<xsl:text>54a Uplatnenie daňovej straty vykázanej za rok 2025, najviac do sumy uvedenej v r. 4 stĺpec 50a, maximálne však do sumy zodpovedajúcej kladnému rozdielu sumy uvedenej v r. 45 a súm na (r. 51 + r. 52 + r. 53 + r. 54): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4827,7 +4884,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>58 Pr&#237;jmy z tabuľky č. 1, stĺ. 1, r. 13: </xsl:text>
+			<xsl:text>58 Príjmy z tabuľky č. 1, stĺ. 1, r. 13: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4841,7 +4898,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>59 V&#253;davky z tabuľky č. 1, stĺ. 2, r. 13: </xsl:text>
+			<xsl:text>59 Výdavky z tabuľky č. 1, stĺ. 2, r. 13: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4855,7 +4912,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>60 Z&#225;klad dane (rozdiel r. 58 a r. 59): </xsl:text>
+			<xsl:text>60 Základ dane (rozdiel r. 58 a r. 59): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4869,7 +4926,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>61 V&#253;sledok hospod&#225;renia (zisk): </xsl:text>
+			<xsl:text>61 Výsledok hospodárenia (zisk): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4883,7 +4940,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>62 V&#253;sledok hospod&#225;renia (strata): -</xsl:text>
+			<xsl:text>62 Výsledok hospodárenia (strata): -</xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4897,7 +4954,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>63 Položky zvyšuj&#250;ce z&#225;klad dane (znižuj&#250;ce stratu) [&#167; 17 až &#167; 17b , &#167; 17d, &#167; 19 ods. 3 p&#237;sm. n) a &#167; 21 ods. 1 p&#237;sm. h) tret&#237; bod z&#225;kona]: </xsl:text>
+			<xsl:text>63 Položky zvyšujúce základ dane (znižujúce stratu) [§ 17 až § 17b , § 17d, § 19 ods. 3 písm. n) a § 21 ods. 1 písm. h) tretí bod zákona]: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4911,7 +4968,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text >64 Položky znižuj&#250;ce z&#225;klad dane (zvyšuj&#250;ce stratu) (&#167;17 až &#167; 17b a &#167; 17d z&#225;kona): </xsl:text>
+			<xsl:text >64 Položky znižujúce základ dane (zvyšujúce stratu) (§17 až § 17b a § 17d zákona): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4941,7 +4998,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4957,7 +5014,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4973,7 +5030,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -4989,7 +5046,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5005,7 +5062,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5021,7 +5078,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5037,7 +5094,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5053,7 +5110,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5069,7 +5126,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5085,7 +5142,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5101,7 +5158,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5117,7 +5174,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5133,7 +5190,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5149,7 +5206,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5165,7 +5222,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5181,7 +5238,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5197,7 +5254,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5213,7 +5270,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5229,7 +5286,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5245,7 +5302,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5261,7 +5318,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5277,7 +5334,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5293,7 +5350,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5307,7 +5364,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>66 Pr&#237;jmy z tabuľky č. 2, r. 11, stĺ. 1: </xsl:text>
+			<xsl:text>66 Príjmy z tabuľky č. 2, r. 11, stĺ. 1: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5321,7 +5378,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>67 V&#253;davky z tabuľky č. 2, r. 11, stĺ. 2: </xsl:text>
+			<xsl:text>67 Výdavky z tabuľky č. 2, r. 11, stĺ. 2: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5335,7 +5392,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>68 Osobitn&#253; z&#225;klad dane podľa &#167; 7 z&#225;kona (r. 66 - r. 67, ak je tento rozdiel z&#225;porn&#253;, uv&#225;dza sa na r. 68 nula): </xsl:text>
+			<xsl:text>68 Osobitný základ dane podľa § 7 zákona (r. 66 - r. 67, ak je tento rozdiel záporný, uvádza sa v r. 68 nula): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5351,7 +5408,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5367,7 +5424,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5383,7 +5440,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5399,7 +5456,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5415,7 +5472,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5431,7 +5488,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5447,7 +5504,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5463,7 +5520,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5479,7 +5536,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5495,7 +5552,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5511,7 +5568,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5527,7 +5584,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5543,7 +5600,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5559,7 +5616,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5575,7 +5632,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5591,7 +5648,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5607,7 +5664,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5623,7 +5680,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5639,7 +5696,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5655,7 +5712,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5671,7 +5728,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5687,7 +5744,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5703,7 +5760,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5719,7 +5776,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5735,7 +5792,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5751,7 +5808,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5767,7 +5824,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5783,7 +5840,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5799,7 +5856,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5815,7 +5872,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5831,7 +5888,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5847,7 +5904,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5863,7 +5920,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5879,7 +5936,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5895,7 +5952,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5911,7 +5968,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -5927,7 +5984,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6025,7 +6082,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>75 ods. 8 - na preukázateľne zaplatené príspevky na celoeurópsky osobný dôchodkový produkt a príspevky na doplnkové dôchodkové sporenie maximálne vo výške 180 eur: </xsl:text>
+			<xsl:text>75 ods. 8 - na preukázateľne zaplatené príspevky na celoeurópsky osobný dôchodkový produkt a príspevky na doplnkové dôchodkové sporenie maximálne v úhrnnej výške 180 eur: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6040,7 +6097,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>77 Spolu (r. 73 + r. 74 + r.75) maxim&#225;lne do v&#253;šky z&#225;kladu dane na r. 72: </xsl:text>
+			<xsl:text>77 Spolu (r. 73 + r. 74 + r.75) maximálne do výšky základu dane v r. 72: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6124,7 +6181,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>83 Základ dane znížený o úhrn vyňatých príjmov (r. 80 - r. 82) (ak je rozdiel r. 80 a 82 záporný, uvádza sa v r. 83 nula): </xsl:text>
+			<xsl:text>83 Základ dane znížený o úhrn vyňatých príjmov (r. 80 - r. 82) (ak je rozdiel r. 80 a r. 82 záporný, uvádza sa v r. 83 nula): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6152,7 +6209,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>85 Úhrn príjmov (základov dane) podľa §5, § 6 ods. 3 a 4 a § 8 zákona zo zdrojov v zahraničí: </xsl:text>
+			<xsl:text>85 Úhrn príjmov (základov dane) podľa § 5, § 6 ods. 3 a 4 a § 8 zákona zo zdrojov v zahraničí: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6530,7 +6587,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>112 V&#253;počet percenta dane na &#250;čely z&#225;počtu r. 110 : [(r. 68 - r. 107) alebo r. 68] x 100: </xsl:text>
+			<xsl:text>112 Výpočet percenta dane na účely zápočtu r. 110 : [(r. 68 - r. 107) alebo r. 68] x 100: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6544,7 +6601,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>113 Z dane zaplatenej v zahranič&#237; možno započ&#237;tať [(r. 109 alebo r. 106) x r. 112] : 100: </xsl:text>
+			<xsl:text>113 Z dane zaplatenej v zahraničí možno započítať [(r. 109 alebo r. 106) x r. 112] : 100: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6558,7 +6615,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>114 Daň uznan&#225; na z&#225;počet (r. 113 maxim&#225;lne do sumy na r. 111): </xsl:text>
+			<xsl:text>114 Daň uznaná na zápočet (r. 113 maximálne do sumy v r. 111): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6586,7 +6643,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>116 Daň (daňová povinnosť) zo základu dane zisteného podľa § 4 zákona, z osobitného základu dane podľa § 7 zákona a z osobitného základu dane podľa § 51e zákona (r. 90 + r. 105 + r. 115 + r. 28 Prílohy č. 2 + r. 14 prílohy č. 3): </xsl:text>
+			<xsl:text>116 Daň (daňová povinnosť) zo základu dane zisteného podľa § 4 zákona, z osobitného základu dane podľa § 7 zákona a z osobitného základu dane podľa § 51e zákona a z osobitného základu dane podľa § 51ea zákona (r. 90 + r. 105 + r. 115 + r. 28 prílohy č. 2 + r. 14 prílohy č. 3): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6656,7 +6713,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text disable-output-escaping="yes">120 Rozdiel riadkov r. 117 - r. 119 &gt; 0: </xsl:text>
+			<xsl:text disable-output-escaping="yes">120 Rozdiel r. 117 - r. 119 &gt; 0: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6768,7 +6825,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>128 Suma zamestnaneckej pr&#233;mie nespr&#225;vne vyplatenej zamestn&#225;vateľom alebo spr&#225;vcom dane: </xsl:text>
+			<xsl:text>128 Suma zamestnaneckej prémie nesprávne vyplatenej zamestnávateľom alebo správcom dane: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6782,7 +6839,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>129 Suma preddavku vybran&#225; podľa &#167; 43 z&#225;kona: </xsl:text>
+			<xsl:text>129 Suma preddavku vybraná podľa § 43 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6810,7 +6867,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>131 &#167; 35 z&#225;kona - z pr&#237;jmov zo z&#225;vislej činnosti: </xsl:text>
+			<xsl:text>131 § 35 zákona - z príjmov zo závislej činnosti: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -6824,7 +6881,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>132 &#167; 44 z&#225;kona - na zabezpečenie dane: </xsl:text>
+			<xsl:text>132 § 44 zákona - na zabezpečenie dane: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7018,7 +7075,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>145 Št&#225;t daňovej rezidencie: </xsl:text>
+			<xsl:text>145 Štát daňovej rezidencie: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7093,7 +7150,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>149 Uplatňujem lehotu na podanie daňov&#233;ho priznania podľa &#167; 49 ods. 7 prvej vety z&#225;kona: </xsl:text>
+			<xsl:text>149 Uplatňujem lehotu na podanie daňového priznania podľa § 49 ods. 7 prvej vety zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7137,7 +7194,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Obchodn&#233; meno (n&#225;zov): </xsl:text>
+			<xsl:text>Obchodné meno (názov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="concat(./riadok[1], ./riadok[2])" />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7152,7 +7209,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>spĺňam podmienky na pouk&#225;zanie 3 % z dane: </xsl:text>
+			<xsl:text>spĺňam podmienky na poukázanie 3 % z dane: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7167,7 +7224,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>neuplatňujem postup podľa &#167; 50 z&#225;kona: </xsl:text>
+			<xsl:text>neuplatňujem postup podľa § 50 zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7211,7 +7268,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>neuplatňujem postup podľa &#167; 50aa z&#225;kona: </xsl:text>
+			<xsl:text>neuplatňujem postup podľa § 50aa zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7342,7 +7399,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Uv&#225;dzam osobitn&#233; z&#225;znamy: </xsl:text>
+			<xsl:text>Uvádzam osobitné záznamy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7358,7 +7415,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>K&#243;d št&#225;tu: </xsl:text>
+			<xsl:text>Kód štátu: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7374,7 +7431,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Druh pr&#237;jmu &#167;: </xsl:text>
+			<xsl:text>Druh príjmu §: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7390,7 +7447,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Druh pr&#237;jmu ods. : </xsl:text>
+			<xsl:text>Druh príjmu ods. : </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7406,7 +7463,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Druh pr&#237;jmu p&#237;sm. : </xsl:text>
+			<xsl:text>Druh príjmu písm. : </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7422,7 +7479,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy: </xsl:text>
+			<xsl:text>Príjmy: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7438,7 +7495,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky: </xsl:text>
+			<xsl:text>Výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7454,7 +7511,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>z toho v&#253;davky: </xsl:text>
+			<xsl:text>z toho výdavky: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7468,7 +7525,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Z&#225;znamy: </xsl:text>
+			<xsl:text>Údaje požadované v jednotlivých oddieloch pod tabuľkami č. 1, 2 a 3 sa uvádzajú v členení: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7482,7 +7539,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>154 Počet pr&#237;loh: </xsl:text>
+			<xsl:text>154 Počet príloh: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7496,7 +7553,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Vyhlasujem, že všetky &#250;daje uveden&#233; v daňovom priznan&#237; s&#250; spr&#225;vne a &#250;pln&#233;. D&#225;tum: </xsl:text>
+			<xsl:text>Vyhlasujem, že všetky údaje uvedené v daňovom priznaní sú správne a úplné. Dátum: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7510,7 +7567,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Žiadam o vyplatenie daňov&#233;ho bonusu alebo rozdielu daňov&#233;ho bonusu podľa z&#225;kona (r. 121 alebo rozdiel z r. 142 ak je kladn&#253;): </xsl:text>
+			<xsl:text>Žiadam o vyplatenie daňového bonusu alebo rozdielu daňového bonusu podľa zákona (r. 121 alebo rozdiel z r. 142, ak je kladný): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7539,7 +7596,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>poštovou pouk&#225;žkou (do výšky 15 000 eur vrátane): </xsl:text>
+			<xsl:text>poštovou poukážkou (do výšky 15 000 eur vrátane): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7554,7 +7611,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>na &#250;čet: </xsl:text>
+			<xsl:text>na účet: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7598,7 +7655,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Žiadam o vr&#225;tenie daňov&#233;ho preplatku podľa &#167; 79 z&#225;kona č. 563/2009 Z.z. o spr&#225;ve dan&#237; (daňov&#253; poriadok) a o zmene a doplnen&#237; niektor&#253;ch z&#225;konov v znen&#237; neskorš&#237;ch predpisov (z r. 136 alebo rozdiel z r. 140, ak je z&#225;porn&#253;: </xsl:text>
+			<xsl:text>Žiadam o vrátenie daňového preplatku podľa § 79 zákona č. 563/2009 Z.z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (z r. 136 alebo rozdiel z r. 140, ak je záporný: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7612,7 +7669,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>D&#225;tum: </xsl:text>
+			<xsl:text>Dátum: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7626,7 +7683,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Projekt č&#237;slo: </xsl:text>
+			<xsl:text>Projekt výskumu a vývoja (ďalej len &quot;projekt&quot;) číslo: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7654,7 +7711,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>D&#225;tum začiatku realiz&#225;cie projektu: </xsl:text>
+			<xsl:text>Dátum začiatku realizácie projektu: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7699,7 +7756,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška vyk&#225;zan&#233;ho n&#225;roku na odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj podľa § 30c ods. 1 zákona v zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Výška vykázaného nároku na odpočet výdavkov (nákladov) na výskum a vývoj podľa § 30c ods. 1 zákona v zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7714,7 +7771,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Časť odpoč&#237;tavan&#225; v danom zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Časť odpočítavaná v príslušnom zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7759,7 +7816,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška vyk&#225;zan&#233;ho n&#225;roku na odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj podľa § 30c ods. 1 zákona v zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Výška vykázaného nároku na odpočet výdavkov (nákladov) na výskum a vývoj podľa § 30c ods. 1 zákona v zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7774,7 +7831,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Časť odpoč&#237;tavan&#225; v danom zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Časť odpočítavaná v príslušnom zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7819,7 +7876,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška vyk&#225;zan&#233;ho n&#225;roku na odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj podľa § 30c ods. 1 zákona v zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Výška vykázaného nároku na odpočet výdavkov (nákladov) na výskum a vývoj podľa § 30c ods. 1 zákona v zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7834,7 +7891,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Časť odpoč&#237;tavan&#225; v danom zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Časť odpočítavaná v príslušnom zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7879,7 +7936,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška vyk&#225;zan&#233;ho n&#225;roku na odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj podľa § 30c ods. 1 zákona v zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Výška vykázaného nároku na odpočet výdavkov (nákladov) na výskum a vývoj podľa § 30c ods. 1 zákona v zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7894,7 +7951,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Časť odpoč&#237;tavan&#225; v danom zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Časť odpočítavaná v príslušnom zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7939,7 +7996,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;ška vyk&#225;zan&#233;ho n&#225;roku na odpočet v&#253;davkov (n&#225;kladov) na v&#253;skum a v&#253;voj podľa § 30c ods. 1 zákona v zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Výška vykázaného nároku na odpočet výdavkov (nákladov) na výskum a vývoj podľa § 30c ods. 1 zákona v zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7954,7 +8011,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Časť odpoč&#237;tavan&#225; v danom zdaňovacom obdob&#237;: </xsl:text>
+			<xsl:text>Časť odpočítavaná v príslušnom zdaňovacom období: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -7982,16 +8039,14 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Ciele projektu, ktor&#233; s&#250; dosiahnuteľn&#233; podľa doby jeho realiz&#225;cie a merateľn&#233; po jeho ukončen&#237;: </xsl:text>
+			<xsl:text>Ciele projektu, ktoré sú dosiahnuteľné podľa doby jeho realizácie a merateľné po jeho ukončení: </xsl:text>
 			<xsl:variable name="cleaned-text">
-				<xsl:call-template name="string-replace-all">
-					<xsl:with-param name="text" select="." />
-					<xsl:with-param name="replace" select="'%0A'" />
-					<xsl:with-param name="by" select="''" />
+				<xsl:call-template name="roDecode">
+					<xsl:with-param name="s" select="string(.)" />
 				</xsl:call-template>
 			</xsl:variable>
 			<xsl:call-template name="string-replace-all">
-				<xsl:with-param name="text" select="$cleaned-text" />
+				<xsl:with-param name="text" select="translate($cleaned-text, '&#13;', '')" />
 				<xsl:with-param name="replace" select="'&#10;'" />
 				<xsl:with-param name="by" select="'&#13;&#10;&#09;&#09;&#09;'" />
 			</xsl:call-template>
@@ -8206,7 +8261,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>09 Daň z osobitného základu dane vypočítaná sadzbou dane podľa § 15 písm. a) tretieho bodu zákona (r. 07 x r. 08) : 100: </xsl:text>
+			<xsl:text>09 Daň z osobitného základu dane vypočítaná sadzbou dane podľa § 15 písm. a) piateho bodu zákona (r. 07 x r. 08) : 100: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8389,7 +8444,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma príjmu (výnosu): </xsl:text>
+			<xsl:text>Suma príjmov (výnosov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8404,7 +8459,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma výdavku (nákladu): </xsl:text>
+			<xsl:text>Suma výdavkov (nákladov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8419,7 +8474,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma príjmu (výnosu): </xsl:text>
+			<xsl:text>Suma príjmov (výnosov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8434,7 +8489,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma výdavku (nákladu): </xsl:text>
+			<xsl:text>Suma výdavkov (nákladov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8449,7 +8504,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma príjmu (výnosu): </xsl:text>
+			<xsl:text>Suma príjmov (výnosov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8464,7 +8519,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Suma výdavku (nákladu): </xsl:text>
+			<xsl:text>Suma výdavkov (nákladov): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8506,7 +8561,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>27 Daň z osobitného základu dane vypočítaná sadzbou dane podľa § 15 písm. a) štvrtého bodu zákona (r. 25 x r. 26) : 100: </xsl:text>
+			<xsl:text>27 Daň z osobitného základu dane vypočítaná sadzbou dane podľa § 15 písm. a) šiesteho bodu zákona (r. 25 x r. 26) : 100: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8548,7 +8603,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>02 Výnosy (príjmy) vyplácané z dlhopisov a pokladničných poukážok vydaných iným členským štátom Európskej únie alebo štátom, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore okrem výnosov (príjmov) vyplácaných daňovníkovi podľa § 43 ods. 3písm. i) a v) zákona: </xsl:text>
+			<xsl:text>02 Výnosy (príjmy) vyplácané z dlhopisov a pokladničných poukážok vydaných iným členským štátom Európskej únie alebo štátom, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore okrem výnosov (príjmov) vyplácaných daňovníkovi podľa § 43 ods. 3 písm. i) a v) zákona: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8654,7 +8709,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>09 Úhrn výnosov (príjmov) vyplácaných z dlhopisov a pokladničných poukážok (základov dane), ktoré sú súčasťou osobitného základu dane uvedeného v r. 03: </xsl:text>
+			<xsl:text>09 Úhrn výnosov (príjmov) vyplácaných z dlhopisov a pokladničných poukážok (základov dane), ktoré sú súčasťou osobitného základu dane uvedeného v r. 03 na zápočet: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8739,7 +8794,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>Pr&#237;jmy (v&#253;nosy): </xsl:text>
+			<xsl:text>Príjmy (výnosy): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8754,7 +8809,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>V&#253;davky (n&#225;klady): </xsl:text>
+			<xsl:text>Výdavky (náklady): </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8824,7 +8879,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text disable-output-escaping="yes">06 Základ dane (čiastkový základ dane) z príjmov z výkonu osobného asistenta po úprave o položky zvyšujúce základ dane alebo znižujúce základ dane (r. 02 + r. 04 - r. 05) > 0 alebo (r. 03 + r. 04 - r. 05) > 0: </xsl:text>
+			<xsl:text disable-output-escaping="yes">06 Základ dane (čiastkový základ dane) z príjmov z výkonu osobného asistenta po úprave o položky zvyšujúce základ dane alebo znižujúce základ dane (r. 02 + r. 04 - r. 05) > 0 alebo (r. 03 + r. 04 - r. 05) > 0: +</xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -8978,7 +9033,7 @@
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
 			<xsl:text>&#09;</xsl:text>
-			<xsl:text>D&#225;tum: </xsl:text>
+			<xsl:text>Dátum: </xsl:text>
 			<xsl:call-template name="string-replace-all">
 				<xsl:with-param name="text" select="." />
 				<xsl:with-param name="replace" select="'&#10;'" />
@@ -9059,6 +9114,28 @@
 			</xsl:if>
 		</xsl:variable>
 		<xsl:value-of select="concat($dateString,' ',$timeString)"/>
+	</xsl:template>
+	<!-- dekodovanie htmlEncode z PFS_ego.js: %0A = novy riadok, %0B = \, %0C = " -->
+	<xsl:template name="roDecode">
+		<xsl:param name="s"/>
+		<xsl:choose>
+			<xsl:when test="contains($s, '%0A')">
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-before($s, '%0A')"/></xsl:call-template>
+				<xsl:text>&#10;</xsl:text>
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-after($s, '%0A')"/></xsl:call-template>
+			</xsl:when>
+			<xsl:when test="contains($s, '%0B')">
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-before($s, '%0B')"/></xsl:call-template>
+				<xsl:text>\</xsl:text>
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-after($s, '%0B')"/></xsl:call-template>
+			</xsl:when>
+			<xsl:when test="contains($s, '%0C')">
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-before($s, '%0C')"/></xsl:call-template>
+				<xsl:text>"</xsl:text>
+				<xsl:call-template name="roDecode"><xsl:with-param name="s" select="substring-after($s, '%0C')"/></xsl:call-template>
+			</xsl:when>
+			<xsl:otherwise><xsl:value-of select="$s"/></xsl:otherwise>
+		</xsl:choose>
 	</xsl:template>
 </xsl:stylesheet>
 
