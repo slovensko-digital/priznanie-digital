@@ -48,7 +48,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t\t<datumDo>' + htmlEncode($('#nerezidentDo').val()) + '</datumDo>');
     stringBuilder.appendLine('\t\t<TIN>' + htmlEncode($('#TIN').val()) + '</TIN>');
     stringBuilder.appendLine('\t\t</nerezident>');
-    stringBuilder.appendLine('\t<prepojeniePar2>' + (document.getElementById("cbPrepojenie").checked ? '1' : '0') + '</prepojeniePar2>');
+    stringBuilder.appendLine('\t<kontrolaPar2>' + (document.getElementById("cbPrepojenie").checked ? '1' : '0') + '</kontrolaPar2>');
 
     stringBuilder.appendLine('\t<adresaObvPobytu>');
     stringBuilder.appendLine('\t\t<ulica>' + htmlEncode($('#tbUlica14').val()) + '</ulica>');
@@ -90,7 +90,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t</r32>');
 
     stringBuilder.appendLine('\t<r33>');
-    var repeatingCount = $('[id^=layoutRow41819]').length;
+    var repeatingCount = $('[id^=layoutRow43486]').length;
 
     var i = 1;
     for (; i <= repeatingCount; i++) {
@@ -223,6 +223,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t<uplatnujemPar17ods17_ods3a4>' + (document.getElementById("cbPriPrijmoch17Ods6Zak3a4").checked ? '1' : '0') + '</uplatnujemPar17ods17_ods3a4>');
     stringBuilder.appendLine('\t<ukoncujemUplatnovaniePar17ods17_ods1a2>' + (document.getElementById("cbUkoncPriPrijmoch17Ods6Zak1a2").checked ? '1' : '0') + '</ukoncujemUplatnovaniePar17ods17_ods1a2>');
     stringBuilder.appendLine('\t<ukoncujemUplatnovaniePar17ods17_ods3a4>' + (document.getElementById("cbUkoncPriPrijmoch17Ods6Zak3a4").checked ? '1' : '0') + '</ukoncujemUplatnovaniePar17ods17_ods3a4>');
+    stringBuilder.appendLine('\t<zdanitelnePrijmyPar6ods1>' + htmlEncode($('#tbZdanPrijmy').val()) + '</zdanitelnePrijmyPar6ods1>');
     stringBuilder.appendLine('\t<tabulka1a>');
     stringBuilder.appendLine('\t\t<t1r1>');
     stringBuilder.appendLine('\t\t\t<s1>' + htmlEncode($('#t1aR1S1').val()) + '</s1>');
@@ -271,7 +272,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t<r46>' + htmlEncode($('#t46').val()) + '</r46>');
 
     stringBuilder.appendLine('\t<r47>');
-    stringBuilder.appendLine('\t\t<rok>2020</rok>');
+    stringBuilder.appendLine('\t\t<rok>2021</rok>');
     stringBuilder.appendLine('\t\t<udaje>');
     stringBuilder.appendLine('\t\t\t<r02>' + htmlEncode($('#R2_47').val()) + '</r02>');
     stringBuilder.appendLine('\t\t\t<r03>' + htmlEncode($('#R3_47').val()) + '</r03>');
@@ -280,7 +281,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t</r47>');
 
     stringBuilder.appendLine('\t<r48>');
-    stringBuilder.appendLine('\t\t<rok>2021</rok>');
+    stringBuilder.appendLine('\t\t<rok>2022</rok>');
     stringBuilder.appendLine('\t\t<udaje>');
     stringBuilder.appendLine('\t\t\t<r02>' + htmlEncode($('#R2_48').val()) + '</r02>');
     stringBuilder.appendLine('\t\t\t<r03>' + htmlEncode($('#R3_48').val()) + '</r03>');
@@ -289,7 +290,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t</r48>');
 
     stringBuilder.appendLine('\t<r49>');
-    stringBuilder.appendLine('\t\t<rok>2022</rok>');
+    stringBuilder.appendLine('\t\t<rok>2023</rok>');
     stringBuilder.appendLine('\t\t<udaje>');
     stringBuilder.appendLine('\t\t\t<r02>' + htmlEncode($('#R2_49').val()) + '</r02>');
     stringBuilder.appendLine('\t\t\t<r03>' + htmlEncode($('#R3_49').val()) + '</r03>');
@@ -298,7 +299,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t</r49>');
 
     stringBuilder.appendLine('\t<r50>');
-    stringBuilder.appendLine('\t\t<rok>2023</rok>');
+    stringBuilder.appendLine('\t\t<rok>2024</rok>');
     stringBuilder.appendLine('\t\t<udaje>');
     stringBuilder.appendLine('\t\t\t<r02>' + htmlEncode($('#R2_50').val()) + '</r02>');
     stringBuilder.appendLine('\t\t\t<r03>' + htmlEncode($('#R3_50').val()) + '</r03>');
@@ -307,7 +308,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t</r50>');
 
     stringBuilder.appendLine('\t<r50a>');
-    stringBuilder.appendLine('\t\t<rok>2024</rok>');
+    stringBuilder.appendLine('\t\t<rok>2025</rok>');
     stringBuilder.appendLine('\t\t<udaje>');
     stringBuilder.appendLine('\t\t\t<r02>' + htmlEncode($('#R2_50a').val()) + '</r02>');
     stringBuilder.appendLine('\t\t\t<r04>' + htmlEncode($('#R4_50a').val()) + '</r04>');
@@ -596,7 +597,7 @@ function createxmlfinal() {
             stringBuilder.appendLine('\t\t\t<zTohoVydavky>' + htmlEncode($('#odd13zToho').val()) + '</zTohoVydavky>');
             stringBuilder.appendLine('\t\t</udajeOprijmoch>');
         } else {
-            if (!document.getElementById("layoutRow41712_Repeating_" + i)) break;
+            if (!document.getElementById("layoutRow43368_Repeating_" + i)) break;
             stringBuilder.appendLine('\t\t<udajeOprijmoch>');
             stringBuilder.appendLine('\t\t\t<kodStatu>' + htmlEncode($('#odd13kod_Repeating_' + i).val()) + '</kodStatu>');
             stringBuilder.appendLine('\t\t\t<druhPrimuPar>' + htmlEncode($('#odd13Par_Repeating_' + i).val()) + '</druhPrimuPar>');
@@ -632,7 +633,7 @@ function createxmlfinal() {
     stringBuilder.appendLine('\t\t<datum>' + htmlEncode($('#dtpDatumDB').val()) + '</datum>');
     stringBuilder.appendLine('\t</danovyPreplatokBonus>');
 
-    var lr = $("[id^='layoutRow41835']");
+    var lr = $("[id^='layoutRow43502']");
     var polePoli = new Array();
     polePoli.push(lr.eq(0).find("[id^='DatumProjektu']").val());
     polePoli.push(lr.eq(0).find("[id^='Pri1r1DatumOd']").val());
@@ -734,20 +735,42 @@ function createxmlfinal() {
 
     stringBuilder.appendLine('\t</pril1bPar30eVydavkyInvesticie>');
 
-    stringBuilder.appendLine('\t<pril1cPar30caVydavkySport>');
-    for (var z = 1; z <= 5; z++) {//5 rovnakych riadkov
-        stringBuilder.appendLine('\t\t<r0' + z + '>');
-        stringBuilder.appendLine('\t\t\t<s01Od>' + htmlEncode($('#Pri1cr' + z + 'DatumOd').val()) + '</s01Od>');
-        stringBuilder.appendLine('\t\t\t<s01Do>' + htmlEncode($('#Pri1cr' + z + 'DatumDo').val()) + '</s01Do>');
-        stringBuilder.appendLine('\t\t\t<s02>' + htmlEncode($('#Pri1cr' + z + 'Stlpec2').val()) + '</s02>');
-        stringBuilder.appendLine('\t\t\t<s03>' + htmlEncode($('#Pri1cr' + z + 'Stlpec3').val()) + '</s03>');
-        stringBuilder.appendLine('\t\t</r0' + z + '>');
+    // DPFO B 2026: kazda sportova organizacia = samostatny pril1cPar30caVydavkySport,
+    // VydavkySport (r01-r08) iba v prvom vyskyte - opakovacia sekcia layoutRow43595
+    var sportOrgCount = $('div[id^=layoutRow43595]').length;
+    if (sportOrgCount < 1) sportOrgCount = 1;
+    for (var so = 1; so <= sportOrgCount; so++) {
+        var soOdsad = '\t\t';
+        stringBuilder.appendLine('\t<pril1cPar30caVydavkySport>');
+        if (so == 1) {
+            stringBuilder.appendLine('\t\t<VydavkySport>');
+            for (var z = 1; z <= 5; z++) {//5 rovnakych riadkov
+                stringBuilder.appendLine('\t\t\t<r0' + z + '>');
+                stringBuilder.appendLine('\t\t\t\t<s01Od>' + htmlEncode($('#Pri1cr' + z + 'DatumOd').val()) + '</s01Od>');
+                stringBuilder.appendLine('\t\t\t\t<s01Do>' + htmlEncode($('#Pri1cr' + z + 'DatumDo').val()) + '</s01Do>');
+                stringBuilder.appendLine('\t\t\t\t<s02>' + htmlEncode($('#Pri1cr' + z + 'Stlpec2').val()) + '</s02>');
+                stringBuilder.appendLine('\t\t\t\t<s03>' + htmlEncode($('#Pri1cr' + z + 'Stlpec3').val()) + '</s03>');
+                stringBuilder.appendLine('\t\t\t</r0' + z + '>');
+            }
+            stringBuilder.appendLine('\t\t\t<r06>' + htmlEncode($('#Pri1cr6Stlpec3').val()) + '</r06>');
+            stringBuilder.appendLine('\t\t\t<r07>' + htmlEncode($('#Pri1cr7Stlpec3').val()) + '</r07>');
+            stringBuilder.appendLine('\t\t\t<r08>' + htmlEncode($('#Pri1cr8Stlpec3').val()) + '</r08>');
+            stringBuilder.appendLine('\t\t</VydavkySport>');
+        }
+        stringBuilder.appendLine(soOdsad + '<sportOrganizacia>');
+        stringBuilder.appendLine(soOdsad + '\t<cisloOrg>' + so + '</cisloOrg>');
+        stringBuilder.appendLine(soOdsad + '\t<datumZaciatku>' + htmlEncode(getPageValue1Xml(so, 'DatumPril1c')) + '</datumZaciatku>');
+        stringBuilder.appendLine(soOdsad + '\t<ico>' + htmlEncode(getPageValue1Xml(so, 'tbicoPril1c')) + '</ico>');
+        stringBuilder.appendLine(soOdsad + '\t<nazov>' + htmlEncode(getPageValue1Xml(so, 'tbNazovPril1c')) + '</nazov>');
+        stringBuilder.appendLine(soOdsad + '\t<adresa>');
+        stringBuilder.appendLine(soOdsad + '\t\t<ulica>' + htmlEncode(getPageValue1Xml(so, 'tbUlicaPril1c')) + '</ulica>');
+        stringBuilder.appendLine(soOdsad + '\t\t<cislo>' + htmlEncode(getPageValue1Xml(so, 'tbCisloDomuPril1c')) + '</cislo>');
+        stringBuilder.appendLine(soOdsad + '\t\t<psc>' + htmlEncode(getPageValue1Xml(so, 'tbPSCPril1c')) + '</psc>');
+        stringBuilder.appendLine(soOdsad + '\t\t<obec>' + htmlEncode(getPageValue1Xml(so, 'tbObecPril1c')) + '</obec>');
+        stringBuilder.appendLine(soOdsad + '\t</adresa>');
+        stringBuilder.appendLine(soOdsad + '</sportOrganizacia>');
+        stringBuilder.appendLine('\t</pril1cPar30caVydavkySport>');
     }
-    stringBuilder.appendLine('\t\t<r06>' + htmlEncode($('#Pri1cr6Stlpec3').val()) + '</r06>');
-    stringBuilder.appendLine('\t\t<r07>' + htmlEncode($('#Pri1cr7Stlpec3').val()) + '</r07>');
-    stringBuilder.appendLine('\t\t<r08>' + htmlEncode($('#Pri1cr8Stlpec3').val()) + '</r08>');
-
-    stringBuilder.appendLine('\t</pril1cPar30caVydavkySport>');
 
     stringBuilder.appendLine('\t<pril2PodielyNaZisku>');
     stringBuilder.appendLine('\t\t<pr1>' + htmlEncode($('#tbPr2S1_01').val()) + '</pr1>');
@@ -953,7 +976,7 @@ function processHlavicka(hlavicka) {
                     if (bNode.nodeName == "datumDo") $('#nerezidentDo').val(getNodeValue(bNode));
                     if (bNode.nodeName == "TIN") $('#TIN').val(getNodeValue(bNode));
                 }
-            case 'prepojeniePar2': document.getElementById("cbPrepojenie").checked = (getNodeValue(aNode) == '1' ? true : false); break;
+            case 'kontrolaPar2': document.getElementById("cbPrepojenie").checked = (getNodeValue(aNode) == '1' ? true : false); break;
 
             case 'adresaObvPobytu':
                 for (var j = 0; j < aNode.childNodes.length; j++) {
@@ -996,6 +1019,8 @@ function processHlavicka(hlavicka) {
 }
 
 function processTelo(telo) {
+    var pril1cLoaded = false; // pril1cPar30caVydavkySport - prvy vyskyt uz spracovany
+    var pril1cOrgIdx = 0;     // poradie sportovej organizacie cez vsetky vyskyty
     for (var i = 0; i < telo.childNodes.length; i++) {
         var aNode = telo.childNodes[i];
         if (aNode.nodeName == "#text") continue;
@@ -1030,7 +1055,7 @@ function processTelo(telo) {
             case 'r33': //opakovacie polia
                 var dietaCount = 0;
 
-                removeSections('layoutRow41819');
+                removeSections('layoutRow43486');
 
                 for (var j = 0; j < aNode.childNodes.length; j++) {
                     var bNode = aNode.childNodes[j];
@@ -1038,7 +1063,7 @@ function processTelo(telo) {
                         dietaCount++;
                         if (dietaCount > 4)
                             if (j != 0) {
-                                var addButton = $('div[id^=layoutRow41819]').last().find('#addSectionlayoutRow41819');//34277 neexistuje
+                                var addButton = $('div[id^=layoutRow43486]').last().find('#addSectionlayoutRow43486');//34277 neexistuje
                                 addSection(4, 20, addButton);
                             }
                         for (var k = 0; k < bNode.childNodes.length; k++) {
@@ -1230,6 +1255,7 @@ function processTelo(telo) {
 
             case 'ukoncujemUplatnovaniePar17ods17_ods1a2': document.getElementById("cbUkoncPriPrijmoch17Ods6Zak1a2").checked = (getNodeValue(aNode) == '1' ? true : false); break;
             case 'ukoncujemUplatnovaniePar17ods17_ods3a4': document.getElementById("cbUkoncPriPrijmoch17Ods6Zak3a4").checked = (getNodeValue(aNode) == '1' ? true : false); break;
+            case 'zdanitelnePrijmyPar6ods1': $('#tbZdanPrijmy').val(getNodeValue(aNode)); break;
 
             case 'tabulka1a':
                 for (var j = 0; j < aNode.childNodes.length; j++) {
@@ -1730,7 +1756,7 @@ function processTelo(telo) {
 
                                     if (cNode.nodeName == "kodStatu") {
                                         if (l > 6) {
-                                            var addButton = $('div[id^=layoutRow41712]').last().find('#addSectionlayoutRow41712');
+                                            var addButton = $('div[id^=layoutRow43368]').last().find('#addSectionlayoutRow43368');
                                             addSection(6, 20, addButton);
                                         }
                                         $('#odd13kod_Repeating_' + (l - 1)).val(getNodeValue(cNode));
@@ -1808,34 +1834,51 @@ function processTelo(telo) {
                 stringBuilder.appendLine('\t</pril1cPar30caVydavkySport>');
 
             case 'pril1cPar30caVydavkySport':
-                var r01 = aNode.getElementsByTagName('r01')[0];
-                $("#Pri1cr1DatumOd").val(upravdatum(getElementsValXml(r01.getElementsByTagName('s01Od')[0])));
-                $("#Pri1cr1DatumDo").val(upravdatum(getElementsValXml(r01.getElementsByTagName('s01Do')[0])));
-                $("#Pri1cr1Stlpec2").val(getElementsValXml(r01.getElementsByTagName('s02')[0]));
-                $("#Pri1cr1Stlpec3").val(getElementsValXml(r01.getElementsByTagName('s03')[0]));
-                var r02 = aNode.getElementsByTagName('r02')[0];
-                $("#Pri1cr2DatumOd").val(upravdatum(getElementsValXml(r02.getElementsByTagName('s01Od')[0])));
-                $("#Pri1cr2DatumDo").val(upravdatum(getElementsValXml(r02.getElementsByTagName('s01Do')[0])));
-                $("#Pri1cr2Stlpec2").val(getElementsValXml(r02.getElementsByTagName('s02')[0]));
-                $("#Pri1cr2Stlpec3").val(getElementsValXml(r02.getElementsByTagName('s03')[0]));
-                var r03 = aNode.getElementsByTagName('r03')[0];
-                $("#Pri1cr3DatumOd").val(upravdatum(getElementsValXml(r03.getElementsByTagName('s01Od')[0])));
-                $("#Pri1cr3DatumDo").val(upravdatum(getElementsValXml(r03.getElementsByTagName('s01Do')[0])));
-                $("#Pri1cr3Stlpec2").val(getElementsValXml(r03.getElementsByTagName('s02')[0]));
-                $("#Pri1cr3Stlpec3").val(getElementsValXml(r03.getElementsByTagName('s03')[0]));
-                var r04 = aNode.getElementsByTagName('r04')[0];
-                $("#Pri1cr4DatumOd").val(upravdatum(getElementsValXml(r04.getElementsByTagName('s01Od')[0])));
-                $("#Pri1cr4DatumDo").val(upravdatum(getElementsValXml(r04.getElementsByTagName('s01Do')[0])));
-                $("#Pri1cr4Stlpec2").val(getElementsValXml(r04.getElementsByTagName('s02')[0]));
-                $("#Pri1cr4Stlpec3").val(getElementsValXml(r04.getElementsByTagName('s03')[0]));
-                var r05 = aNode.getElementsByTagName('r05')[0];
-                $("#Pri1cr5DatumOd").val(upravdatum(getElementsValXml(r05.getElementsByTagName('s01Od')[0])));
-                $("#Pri1cr5DatumDo").val(upravdatum(getElementsValXml(r05.getElementsByTagName('s01Do')[0])));
-                $("#Pri1cr5Stlpec2").val(getElementsValXml(r05.getElementsByTagName('s02')[0]));
-                $("#Pri1cr5Stlpec3").val(getElementsValXml(r05.getElementsByTagName('s03')[0]));
-                $("#Pri1cr6Stlpec3").val(getElementsValXml(aNode.getElementsByTagName('r06')[0]));
-                $("#Pri1cr7Stlpec3").val(getElementsValXml(aNode.getElementsByTagName('r07')[0]));
-                $("#Pri1cr8Stlpec3").val(getElementsValXml(aNode.getElementsByTagName('r08')[0]));
+                // DPFO B 2026: pril1cPar30caVydavkySport sa opakuje (1 sportOrganizacia na vyskyt),
+                // r01-r08 su vo VydavkySport (iba v prvom vyskyte); stary format ich ma priamo
+                var vsNode = aNode.getElementsByTagName('VydavkySport')[0];
+                if (!vsNode && aNode.getElementsByTagName('r01')[0]) vsNode = aNode;
+                if (vsNode) {
+                    for (var rz = 1; rz <= 5; rz++) {
+                        var rNode = vsNode.getElementsByTagName('r0' + rz)[0];
+                        if (rNode) {
+                            $('#Pri1cr' + rz + 'DatumOd').val(upravdatum(getElementsValXml(rNode.getElementsByTagName('s01Od')[0])));
+                            $('#Pri1cr' + rz + 'DatumDo').val(upravdatum(getElementsValXml(rNode.getElementsByTagName('s01Do')[0])));
+                            $('#Pri1cr' + rz + 'Stlpec2').val(getElementsValXml(rNode.getElementsByTagName('s02')[0]));
+                            $('#Pri1cr' + rz + 'Stlpec3').val(getElementsValXml(rNode.getElementsByTagName('s03')[0]));
+                        }
+                    }
+                    $("#Pri1cr6Stlpec3").val(getElementsValXml(vsNode.getElementsByTagName('r06')[0]));
+                    $("#Pri1cr7Stlpec3").val(getElementsValXml(vsNode.getElementsByTagName('r07')[0]));
+                    $("#Pri1cr8Stlpec3").val(getElementsValXml(vsNode.getElementsByTagName('r08')[0]));
+                }
+                // sportOrganizacia - opakovacia sekcia layoutRow43595, pocitadlo cez vsetky vyskyty
+                if (!pril1cLoaded) {
+                    pril1cLoaded = true;
+                    pril1cOrgIdx = 0;
+                    while ($('div[id^=layoutRow43595]').length > 1) {
+                        removeSection(1, $('div[id^=layoutRow43595]').last().find('[id^=removeSectionlayoutRow43595]'));
+                    }
+                }
+                var sportOrgs = aNode.getElementsByTagName('sportOrganizacia');
+                for (var so = 0; so < sportOrgs.length; so++) {
+                    var sportOrg = sportOrgs[so];
+                    pril1cOrgIdx++;
+                    var soPage = pril1cOrgIdx;
+                    if (soPage > 1) {
+                        addSection(1, 9999, $('div[id^=layoutRow43595]').last().find('[id^=addSectionlayoutRow43595]'));
+                    }
+                    setPageValue1Xml(soPage, 'DatumPril1c', upravdatum(getElementsValXml(sportOrg.getElementsByTagName('datumZaciatku')[0])));
+                    setPageValue1Xml(soPage, 'tbicoPril1c', getElementsValXml(sportOrg.getElementsByTagName('ico')[0]));
+                    setPageValue1Xml(soPage, 'tbNazovPril1c', getElementsValXml(sportOrg.getElementsByTagName('nazov')[0]));
+                    var sportOrgAdresa = sportOrg.getElementsByTagName('adresa')[0];
+                    if (sportOrgAdresa) {
+                        setPageValue1Xml(soPage, 'tbUlicaPril1c', getElementsValXml(sportOrgAdresa.getElementsByTagName('ulica')[0]));
+                        setPageValue1Xml(soPage, 'tbCisloDomuPril1c', getElementsValXml(sportOrgAdresa.getElementsByTagName('cislo')[0]));
+                        setPageValue1Xml(soPage, 'tbPSCPril1c', getElementsValXml(sportOrgAdresa.getElementsByTagName('psc')[0]));
+                        setPageValue1Xml(soPage, 'tbObecPril1c', getElementsValXml(sportOrgAdresa.getElementsByTagName('obec')[0]));
+                    }
+                }
                 break;
 
             case 'pril2PodielyNaZisku':
@@ -2000,13 +2043,13 @@ break;*/
 
     if (prilPar30cOdpocetVydavkov.length != 0) {
         for (var t = 0; t < prilPar30cOdpocetVydavkov.length; t++) {
-            var thisLR = $("[id^='layoutRow41835']:last");//takéto id pre layoutRow vo formulári aktuálne neexistuje (20221206, zz)
+            var thisLR = $("[id^='layoutRow43502']:last");//takéto id pre layoutRow vo formulári aktuálne neexistuje (20221206, zz)
             if (t != 0) {
-                addSection(1, 999, thisLR.find("[id^='addSectionlayoutRow41835']"));
-                var policko = $("[id^='layoutRow41835']:last").find("[id^='Pri1r7']").attr("disabled", true);
+                addSection(1, 999, thisLR.find("[id^='addSectionlayoutRow43502']"));
+                var policko = $("[id^='layoutRow43502']:last").find("[id^='Pri1r7']").attr("disabled", true);
                 policko.attr("disabled", true);
             }
-            var thisLR = $("[id^='layoutRow41835']:last");
+            var thisLR = $("[id^='layoutRow43502']:last");
             var prilPar30cOdpocetVydavkovXML = prilPar30cOdpocetVydavkov[t];
 
             thisLR.find("[id^='ProjektCislo']").val(getElementsValXml(prilPar30cOdpocetVydavkovXML.getElementsByTagName('projektCislo')[0]));
@@ -2043,13 +2086,13 @@ break;*/
             thisLR.find("[id^='Pri1r8']").val(getElementsValXml(prilPar30cOdpocetVydavkovXML.getElementsByTagName('r08')[0]));
             thisLR.find("[id^='Pri1r9']").val(getElementsValXml(prilPar30cOdpocetVydavkovXML.getElementsByTagName('r09')[0]));
 
-            if ($('[id^=layoutRow41835]').length == prilPar30cOdpocetVydavkov.length)
+            if ($('[id^=layoutRow43502]').length == prilPar30cOdpocetVydavkov.length)
                 $("#Pri1r7").change();
         }
 
 
         // Nastavenie obmedzeni datumov		
-        var allLR = $("[id^='layoutRow41835']");
+        var allLR = $("[id^='layoutRow43502']");
 
         allLR.each(function () {
             var lr = $(this);
@@ -2253,6 +2296,18 @@ function getNodeValue(node) {
     return node.firstChild.nodeValue;
 }
 
+// prepisznakyFdf + escapovanie spatnych lomiek (pred) a zatvoriek (po, iba neescapovanych),
+// funguje s verziou PFS_ego.js, ktora zatvorky escapuje, aj s tou, ktora nie
+function prepisznakyFdf643(str, isupper) {
+    if (neprepisovatZnakyFdf || !str) {
+        return prepisznakyFdf(str, isupper);
+    }
+    var vysledok = prepisznakyFdf(String(str).replace(/\\/g, '\\\\'), isupper);
+    return vysledok.replace(/(\\*)([()])/g, function (m, lomky, zatvorka) {
+        return lomky.length % 2 == 0 ? lomky + '\\' + zatvorka : m;
+    });
+}
+
 function createfdf(segment, index) {
     var result = null;
 
@@ -2260,7 +2315,7 @@ function createfdf(segment, index) {
         result = createMainFdf();
     }
     if (segment == 1) {
-        var fdfs = createNfdf();
+        var fdfs = createNfdf().concat(createSportNfdf());
         if (index < fdfs.length) {
             result = fdfs[index];
         }
@@ -2271,7 +2326,7 @@ function createfdf(segment, index) {
 function createNfdf() {
     var fdfObsah = new Array();
     var pocetvsetkychsekcii = 1;
-    var pocetvsetkychsekcii = $("[id^='layoutRow41835_']").length;
+    var pocetvsetkychsekcii = $("[id^='layoutRow43502_']").length;
     var pocetsekciinastranu = 1;
     var pocetmaxstran = 10;
     var davka = 0;
@@ -2297,155 +2352,157 @@ function createMainFdf() {
     stringBuilder.appendLine('<< /FDF');
     stringBuilder.appendLine('<< /Fields');
     stringBuilder.appendLine('[');
-    stringBuilder.appendLine('    << /V(' + prepisznakyFdf('Tlačivo vytlačené z Portálu FS', false) + ')/T (print)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbDic1').val()) + ')/T (dic)>>');
+    stringBuilder.appendLine('    << /V(' + prepisznakyFdf643('Tlačivo vytlačené z Portálu FS', false) + ')/T (print)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbDic1').val()) + ')/T (dic)>>');
+    stringBuilder.appendLine('    << /V (' + celacast($('#tbZdanPrijmy').val()) + ')/T (zpp)>>');
+    stringBuilder.appendLine('    << /V (' + desatinnacast($('#tbZdanPrijmy').val(), 2) + ')/T (zppd)>>');
     if (!!$('#dtpDatumNarodenia2').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumNarodenia2').val().split(".")[0]) + ')/T (02a)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumNarodenia2').val().split(".")[0]) + ')/T (02a)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (02a)>>');
     }
     if (!!$('#dtpDatumNarodenia2').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumNarodenia2').val().split(".")[1]) + ')/T (02b)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumNarodenia2').val().split(".")[1]) + ')/T (02b)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (02b)>>');
     }
     if (!!$('#dtpDatumNarodenia2').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumNarodenia2').val().split(".")[2]) + ')/T (02c)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumNarodenia2').val().split(".")[2]) + ')/T (02c)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (02c)>>');
     }
     stringBuilder.appendLine('    << /V (' + ($('#rbDruhVykazuRiadny').is(':checked') ? 'X' : '') + ')/T (dp1)>>');
     stringBuilder.appendLine('    << /V (' + ($('#rbDruhVykazuOpravny').is(':checked') ? 'X' : '') + ')/T (dp2)>>');
     stringBuilder.appendLine('    << /V (' + ($('#rbDruhVykazuDodatocny').is(':checked') ? 'X' : '') + ')/T (dp3)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbRok').val().substr(2, 2)) + ')/T (rok)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbRok').val().substr(2, 2)) + ')/T (rok)>>');
     if (!!$('#dtpDatumDDP').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDDP').val().split(".")[0]) + ')/T (dz1)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDDP').val().split(".")[0]) + ')/T (dz1)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (dz1)>>');
     }
     if (!!$('#dtpDatumDDP').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDDP').val().split(".")[1]) + ')/T (dz2)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDDP').val().split(".")[1]) + ')/T (dz2)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (dz2)>>');
     }
     if (!!$('#dtpDatumDDP').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDDP').val().split(".")[2].substr(2, 2)) + ')/T (dz3)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDDP').val().split(".")[2].substr(2, 2)) + ')/T (dz3)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (dz3)>>');
     }
-    /*stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val()) + ')/T (03a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val()) + ')/T (03b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val()) + ')/T (03c)>>');*/
+    /*stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val()) + ')/T (03a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val()) + ')/T (03b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val()) + ')/T (03c)>>');*/
 
     if (!!$('#cmbSKNACE3').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val().substr(0, 2)) + ')/T (03a)>>	');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val().substr(0, 2)) + ')/T (03a)>>	');
     } else {
         stringBuilder.appendLine('    << /V ()/T (03a)>>	');
     }
     if (!!$('#cmbSKNACE3').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val().substr(2, 2)) + ')/T (03b)>>	');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val().substr(2, 2)) + ')/T (03b)>>	');
     } else {
         stringBuilder.appendLine('    << /V ()/T (03b)>>	');
     }
     if (!!$('#cmbSKNACE3').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3').val().substr(4, 1)) + ')/T (03c)>>	');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3').val().substr(4, 1)) + ')/T (03c)>>	');
     } else {
         stringBuilder.appendLine('    << /V ()/T (03c)>>	');
     }
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbSKNACE3 option:selected').text().substr(8).replace(/&nbsp;/gi, ' ').replace(/\u00a0/g, ' ')) + ')/T (hpc)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPriezvisko4').val()) + ')/T (04)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbMeno5').val()) + ')/T (05)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbTitul6').val()) + ')/T (06a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbTitul62').val()) + ')/T (06b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbUlica7').val()) + ')/T (07)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbCisloDomu8').val()) + ')/T (08)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPSC9').val()) + ')/T (09)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbObec10').val()) + ')/T (10)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbStat11').val()) + ')/T (11)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbSKNACE3 option:selected').text().substr(8).replace(/&nbsp;/gi, ' ').replace(/\u00a0/g, ' ')) + ')/T (hpc)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPriezvisko4').val()) + ')/T (04)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbMeno5').val()) + ')/T (05)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbTitul6').val()) + ')/T (06a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbTitul62').val()) + ')/T (06b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbUlica7').val()) + ')/T (07)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbCisloDomu8').val()) + ')/T (08)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPSC9').val()) + ')/T (09)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbObec10').val()) + ')/T (10)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbStat11').val()) + ')/T (11)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbNerezident').is(':checked') ? 'X' : '') + ')/T (12a)>>');
     if (!!$('#nerezidentOd').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentOd').val().split(".")[0]) + ')/T (12b)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentOd').val().split(".")[0]) + ')/T (12b)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12b)>>');
     }
     if (!!$('#nerezidentOd').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentOd').val().split(".")[1]) + ')/T (12c)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentOd').val().split(".")[1]) + ')/T (12c)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12c)>>');
     }
     if (!!$('#nerezidentOd').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentOd').val().split(".")[2].substr(2, 2)) + ')/T (12d)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentOd').val().split(".")[2].substr(2, 2)) + ')/T (12d)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12d)>>');
     }
     if (!!$('#nerezidentDo').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentDo').val().split(".")[0]) + ')/T (12e)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentDo').val().split(".")[0]) + ')/T (12e)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12e)>>');
     }
     if (!!$('#nerezidentDo').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentDo').val().split(".")[1]) + ')/T (12f)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentDo').val().split(".")[1]) + ')/T (12f)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12f)>>');
     }
     if (!!$('#nerezidentDo').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#nerezidentDo').val().split(".")[2].substr(2, 2)) + ')/T (12g)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#nerezidentDo').val().split(".")[2].substr(2, 2)) + ')/T (12g)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (12g)>>');
     }
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#TIN').val()) + ')/T (12h)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#TIN').val()) + ')/T (12h)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbPrepojenie').is(':checked') ? 'X' : '') + ')/T (13)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbUlica14').val()) + ')/T (14)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbCisloDomu15').val()) + ')/T (15)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPSC16').val()) + ')/T (16)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbObec17').val()) + ')/T (17)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPriezvisko18').val()) + ')/T (18)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbMeno19').val()) + ')/T (19)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbTitulPred20').val()) + ')/T (20a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbTitulZa20').val()) + ')/T (20b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t21_1RC').val()) + ')/T (21a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t21_2RC').val()) + ')/T (21b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbUlica22').val()) + ')/T (22)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbCislo23').val()) + ')/T (23)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPSC24').val()) + ')/T (24)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbObec25').val()) + ')/T (25)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbStat26').val()) + ')/T (26)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbTelCislo27').val()) + ')/T (27)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbEmail28').val()) + ')/T (28)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbUlica14').val()) + ')/T (14)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbCisloDomu15').val()) + ')/T (15)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPSC16').val()) + ')/T (16)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbObec17').val()) + ')/T (17)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPriezvisko18').val()) + ')/T (18)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbMeno19').val()) + ')/T (19)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbTitulPred20').val()) + ')/T (20a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbTitulZa20').val()) + ')/T (20b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t21_1RC').val()) + ')/T (21a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t21_2RC').val()) + ')/T (21b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbUlica22').val()) + ')/T (22)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbCislo23').val()) + ')/T (23)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPSC24').val()) + ')/T (24)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbObec25').val()) + ')/T (25)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbStat26').val()) + ')/T (26)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbTelCislo27').val()) + ')/T (27)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbEmail28').val()) + ')/T (28)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbr29').is(':checked') ? 'X' : '') + ')/T (29)>>');
     if (!!$('#t30').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t30').val().split(".")[0]) + ')/T (30)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t30').val().split(".")[0]) + ')/T (30)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (30)>>');
     }
     if (!!$('#t30').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t30').val().split(".")[1]) + ')/T (30d)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t30').val().split(".")[1]) + ')/T (30d)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (30d)>>');
     }
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r31_1').val()) + ')/T (31a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r31_2a').val()) + ')/T (31b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r31_2b').val()) + ')/T (31c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r31_1').val()) + ')/T (31a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r31_2a').val()) + ')/T (31b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r31_2b').val()) + ')/T (31c)>>');
     stringBuilder.appendLine('    << /V (' + ($('#r32_1').is(':checked') ? 'X' : '') + ')/T (32a)>>');
 
     if (!!$('#r32_2').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r32_2').val().split(".")[0]) + ')/T (32b)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r32_2').val().split(".")[0]) + ')/T (32b)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (32b)>>');
     }
     if (!!$('#r32_2').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r32_2').val().split(".")[1]) + ')/T (32c)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r32_2').val().split(".")[1]) + ')/T (32c)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (32c)>>');
     }
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r32_3').val()) + ')/T (32d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r32_3').val()) + ')/T (32d)>>');
 
     for (i = 0; i < 4; i++) {
         var suffix = i == 0 ? "" : "_Repeating_" + i;
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r33Priezvisko_1' + suffix).val()) + ')/T (33-' + (i + 1) + 'a)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r33RodCislo_2a' + suffix).val()) + ')/T (33-' + (i + 1) + 'b)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r33RodCislo_2b' + suffix).val()) + ')/T (33-' + (i + 1) + 'c)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r33Priezvisko_1' + suffix).val()) + ')/T (33-' + (i + 1) + 'a)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r33RodCislo_2a' + suffix).val()) + ')/T (33-' + (i + 1) + 'b)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r33RodCislo_2b' + suffix).val()) + ')/T (33-' + (i + 1) + 'c)>>');
         stringBuilder.appendLine('    << /V (' + ($('#cbM00_1' + suffix).is(':checked') ? 'X' : '') + ')/T (33-' + (i + 1) + 'e00)>>');
         stringBuilder.appendLine('    << /V (' + ($('#cbM01_1' + suffix).is(':checked') ? 'X' : '') + ')/T (33-' + (i + 1) + 'e01)>>');
         stringBuilder.appendLine('    << /V (' + ($('#cbM02_1' + suffix).is(':checked') ? 'X' : '') + ')/T (33-' + (i + 1) + 'e02)>>');
@@ -2464,9 +2521,9 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + ($('#r33a').is(':checked') ? 'X' : '') + ')/T (33a)>>');
 
     stringBuilder.appendLine('    << /V (' + ($('#cb34_Uplatnujem').is(':checked') ? 'X' : '') + ')/T (34-0)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r34Priezvisko_1').val()) + ')/T (34-1a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r34RodCislo_2a').val()) + ')/T (34-1b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r34RodCislo_2b').val()) + ')/T (34-1c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r34Priezvisko_1').val()) + ')/T (34-1a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r34RodCislo_2a').val()) + ')/T (34-1b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r34RodCislo_2b').val()) + ')/T (34-1c)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbM00_1_OO').is(':checked') ? 'X' : '') + ')/T (34-1e00)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbM01_1_OO').is(':checked') ? 'X' : '') + ')/T (34-1e01)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbM02_1_OO').is(':checked') ? 'X' : '') + ')/T (34-1e02)>>');
@@ -2492,34 +2549,34 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + ($('#r35_1').is(':checked') ? 'X' : '') + ')/T (35a)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#r35_2').val()) + ')/T (35b)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#r35_2').val(), 2) + ')/T (35c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r35_3').val()) + ')/T (35d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r35_3').val()) + ')/T (35d)>>');
     if (!!$('#r35Datum').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r35Datum').val().split(".")[0]) + ')/T (35e)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r35Datum').val().split(".")[0]) + ')/T (35e)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35e)>>');
     }
     if (!!$('#r35Datum').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r35Datum').val().split(".")[1]) + ')/T (35f)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r35Datum').val().split(".")[1]) + ')/T (35f)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35f)>>');
     }
     if (!!$('#r35Datum').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#r35Datum').val().split(".")[2].substr(2, 2)) + ')/T (35g)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#r35Datum').val().split(".")[2].substr(2, 2)) + ')/T (35g)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35g)>>');
     }
     if (!!$('#datumZmluvaUver').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#datumZmluvaUver').val().split(".")[0]) + ')/T (35h)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#datumZmluvaUver').val().split(".")[0]) + ')/T (35h)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35h)>>');
     }
     if (!!$('#datumZmluvaUver').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#datumZmluvaUver').val().split(".")[1]) + ')/T (35i)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#datumZmluvaUver').val().split(".")[1]) + ')/T (35i)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35i)>>');
     }
     if (!!$('#datumZmluvaUver').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#datumZmluvaUver').val().split(".")[2].substr(2, 2)) + ')/T (35j)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#datumZmluvaUver').val().split(".")[2].substr(2, 2)) + ')/T (35j)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (35j)>>');
     }
@@ -2862,10 +2919,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t79').val(), 2) + ')/T (79d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t80').val()) + ')/T (80)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t80').val(), 2) + ')/T (80d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t81').val())) + ')/T (81z)>>');
-    stringBuilder.appendLine('    << /V (' + celacastabs($('#t81').val()) + ')/T (81)>>');
+    stringBuilder.appendLine('    << /V (' + celacast($('#t81').val()) + ')/T (81)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t81').val(), 2) + ')/T (81d)>>');
-    stringBuilder.appendLine('    << /V (' + celacast($('#t82').val()) + ')/T (82)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t82').val())) + ')/T (82z)>>');
+    stringBuilder.appendLine('    << /V (' + celacastabs($('#t82').val()) + ')/T (82)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t82').val(), 2) + ')/T (82d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t83').val()) + ')/T (83)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t83').val(), 2) + ')/T (83d)>>');
@@ -2895,7 +2952,7 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t95').val(), 2) + ')/T (95d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t96').val()) + ')/T (96)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t96').val(), 2) + ')/T (96d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t97').val())) + ')/T (97z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t97').val())) + ')/T (97z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t97').val()) + ')/T (97)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t97').val(), 2) + ')/T (97d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t98').val()) + ')/T (98)>>');
@@ -2916,8 +2973,7 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t105').val(), 2) + ')/T (105d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t106').val()) + ')/T (106)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t106').val(), 2) + ')/T (106d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t107').val())) + ')/T (107z)>>');
-    stringBuilder.appendLine('    << /V (' + celacastabs($('#t107').val()) + ')/T (107)>>');
+    stringBuilder.appendLine('    << /V (' + celacast($('#t107').val()) + ')/T (107)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t107').val(), 2) + ')/T (107d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t108').val()) + ')/T (108)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t108').val(), 2) + ')/T (108d)>>');
@@ -2987,26 +3043,26 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t136').val(), 2) + ')/T (136d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t137').val()) + ')/T (137)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t137').val(), 2) + ')/T (137d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t138').val())) + ')/T (138z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t138').val())) + ')/T (138z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t138').val()) + ')/T (138)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t138').val(), 2) + ')/T (138d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t139').val())) + ')/T (139z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t139').val())) + ')/T (139z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t139').val()) + ')/T (139)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t139').val(), 2) + ')/T (139d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t140').val())) + ')/T (140z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t140').val())) + ')/T (140z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t140').val()) + ')/T (140)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t140').val(), 2) + ')/T (140d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t141').val()) + ')/T (141)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t141').val(), 2) + ')/T (141d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t142').val())) + ')/T (142z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t142').val())) + ')/T (142z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t142').val()) + ')/T (142)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t142').val(), 2) + ')/T (142d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t143').val()) + ')/T (143)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t143').val(), 2) + ')/T (143d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(znamienko($('#t144').val())) + ')/T (144z)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(znamienko($('#t144').val())) + ')/T (144z)>>');
     stringBuilder.appendLine('    << /V (' + celacastabs($('#t144').val()) + ')/T (144)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t144').val(), 2) + ')/T (144d)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t145').val()) + ')/T (145)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t145').val()) + ')/T (145)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t146').val()) + ')/T (146)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t146').val(), 2) + ')/T (146d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#t146a').val()) + ')/T (146a)>>');
@@ -3016,14 +3072,14 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#t148').val()) + ')/T (148)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#t148').val(), 2) + ')/T (148d)>>');
     stringBuilder.appendLine('    << /V (' + ($('#t149').is(':checked') ? 'X' : '') + ')/T (149)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t150').val()) + ')/T (150)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t150').val()) + ')/T (150)>>');
 
     //XII. oddiel
     stringBuilder.appendLine('    << /V (' + ($('#cbNeuplatnujem').is(':checked') ? 'X' : '') + ')/T (neuplatnit)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbico152').val()) + ')/T (151a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbico152').val()) + ')/T (151a)>>');
     var row = divideRows(2, 'tbObchMeno152');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(row[0]) + ')/T (151b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(row[1]) + ')/T (151c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(row[0]) + ')/T (151b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(row[1]) + ')/T (151c)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbSplnam3Per').is(':checked') ? 'X' : '') + ')/T (splnam)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#tbPodiel152').val()) + ')/T (152)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#tbPodiel152').val(), 2) + ')/T (152d)>>');
@@ -3031,23 +3087,23 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + ($('#chbsuhlas').is(':checked') ? 'X' : '') + ')/T (suhlasim)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbParagraf50aa').is(':checked') ? 'X' : '') + ')/T (neuplatnit-rodicia)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbRodneCislo153A_1').val()) + ')/T (153a-rc1)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbRodneCislo153A_2').val()) + ')/T (153a-rc2)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Priezvisko153A').val()) + ')/T (153a-priezvisko)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Meno153A').val()) + ')/T (153a-meno)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbRodneCislo153A_1').val()) + ')/T (153a-rc1)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbRodneCislo153A_2').val()) + ')/T (153a-rc2)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Priezvisko153A').val()) + ')/T (153a-priezvisko)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Meno153A').val()) + ')/T (153a-meno)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbRodneCislo153B_1').val()) + ')/T (153b-rc1)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbRodneCislo153B_2').val()) + ')/T (153b-rc2)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Priezvisko153B').val()) + ')/T (153b-priezvisko)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Meno153B').val()) + ')/T (153b-meno)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbRodneCislo153B_1').val()) + ')/T (153b-rc1)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbRodneCislo153B_2').val()) + ')/T (153b-rc2)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Priezvisko153B').val()) + ')/T (153b-priezvisko)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Meno153B').val()) + ')/T (153b-meno)>>');
     stringBuilder.appendLine('    << /V (' + ($('#chNahrStar').is(':checked') ? 'X' : '') + ')/T (zvereny)>>');
 
     //XIII oddiel
     stringBuilder.appendLine('    << /V (' + ($('#cbUvadza').is(':checked') ? 'X' : '') + ')/T (zaznam1)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod').val().substr(0, 3)) + ')/T (XIII1a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par').val()) + ')/T (XIII1b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods').val()) + ')/T (XIII1c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism').val()) + ')/T (XIII1d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod').val().substr(0, 3)) + ')/T (XIII1a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par').val()) + ')/T (XIII1b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods').val()) + ')/T (XIII1c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism').val()) + ')/T (XIII1d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy').val()) + ')/T (XIII1p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy').val(), 2) + ')/T (XIII1pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky').val()) + ')/T (XIII1v)>>');
@@ -3055,10 +3111,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13zToho').val()) + ')/T (XIII1z)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13zToho').val(), 2) + ')/T (XIII1zd)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod_Repeating_1').val().substr(0, 3)) + ')/T (XIII2a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par_Repeating_1').val()) + ')/T (XIII2b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods_Repeating_1').val()) + ')/T (XIII2c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism_Repeating_1').val()) + ')/T (XIII2d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod_Repeating_1').val().substr(0, 3)) + ')/T (XIII2a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par_Repeating_1').val()) + ')/T (XIII2b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods_Repeating_1').val()) + ')/T (XIII2c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism_Repeating_1').val()) + ')/T (XIII2d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy_Repeating_1').val()) + ')/T (XIII2p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy_Repeating_1').val(), 2) + ')/T (XIII2pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky_Repeating_1').val()) + ')/T (XIII2v)>>');
@@ -3066,10 +3122,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13zToho_Repeating_1').val()) + ')/T (XIII2z)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13zToho_Repeating_1').val(), 2) + ')/T (XIII2zd)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod_Repeating_2').val().substr(0, 3)) + ')/T (XIII3a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par_Repeating_2').val()) + ')/T (XIII3b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods_Repeating_2').val()) + ')/T (XIII3c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism_Repeating_2').val()) + ')/T (XIII3d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod_Repeating_2').val().substr(0, 3)) + ')/T (XIII3a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par_Repeating_2').val()) + ')/T (XIII3b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods_Repeating_2').val()) + ')/T (XIII3c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism_Repeating_2').val()) + ')/T (XIII3d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy_Repeating_2').val()) + ')/T (XIII3p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy_Repeating_2').val(), 2) + ')/T (XIII3pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky_Repeating_2').val()) + ')/T (XIII3v)>>');
@@ -3077,10 +3133,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13zToho_Repeating_2').val()) + ')/T (XIII3z)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13zToho_Repeating_2').val(), 2) + ')/T (XIII3zd)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod_Repeating_3').val().substr(0, 3)) + ')/T (XIII4a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par_Repeating_3').val()) + ')/T (XIII4b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods_Repeating_3').val()) + ')/T (XIII4c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism_Repeating_3').val()) + ')/T (XIII4d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod_Repeating_3').val().substr(0, 3)) + ')/T (XIII4a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par_Repeating_3').val()) + ')/T (XIII4b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods_Repeating_3').val()) + ')/T (XIII4c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism_Repeating_3').val()) + ')/T (XIII4d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy_Repeating_3').val()) + ')/T (XIII4p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy_Repeating_3').val(), 2) + ')/T (XIII4pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky_Repeating_3').val()) + ')/T (XIII4v)>>');
@@ -3088,10 +3144,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13zToho_Repeating_3').val()) + ')/T (XIII4z)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13zToho_Repeating_3').val(), 2) + ')/T (XIII4zd)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod_Repeating_4').val().substr(0, 3)) + ')/T (XIII5a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par_Repeating_4').val()) + ')/T (XIII5b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods_Repeating_4').val()) + ')/T (XIII5c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism_Repeating_4').val()) + ')/T (XIII5d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod_Repeating_4').val().substr(0, 3)) + ')/T (XIII5a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par_Repeating_4').val()) + ')/T (XIII5b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods_Repeating_4').val()) + ')/T (XIII5c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism_Repeating_4').val()) + ')/T (XIII5d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy_Repeating_4').val()) + ')/T (XIII5p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy_Repeating_4').val(), 2) + ')/T (XIII5pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky_Repeating_4').val()) + ')/T (XIII5v)>>');
@@ -3099,10 +3155,10 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13zToho_Repeating_4').val()) + ')/T (XIII5z)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13zToho_Repeating_4').val(), 2) + ')/T (XIII5zd)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13kod_Repeating_5').val().substr(0, 3)) + ')/T (XIII6a)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Par_Repeating_5').val()) + ')/T (XIII6b)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Ods_Repeating_5').val()) + ')/T (XIII6c)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#odd13Pism_Repeating_5').val()) + ')/T (XIII6d)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13kod_Repeating_5').val().substr(0, 3)) + ')/T (XIII6a)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Par_Repeating_5').val()) + ')/T (XIII6b)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Ods_Repeating_5').val()) + ')/T (XIII6c)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#odd13Pism_Repeating_5').val()) + ')/T (XIII6d)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Prijmy_Repeating_5').val()) + ')/T (XIII6p)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#odd13Prijmy_Repeating_5').val(), 2) + ')/T (XIII6pd)>>');
     stringBuilder.appendLine('    << /V (' + celacast($('#odd13Vydavky_Repeating_5').val()) + ')/T (XIII6v)>>');
@@ -3114,12 +3170,12 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + celacast($('#valRekreacia').val()) + ')/T (vyska)>>');
     stringBuilder.appendLine('    << /V (' + desatinnacast($('#valRekreacia').val(), 2) + ')/T (vyskad)>>');
 
-    stringBuilder.appendLine('    << /V (');
-    var polesekcii1 = $("[id^='layoutRow41712']");
+    stringBuilder.append('    << /V (');
+    var polesekcii1 = $("[id^='layoutRow43368']");
     if (polesekcii1.length > 6) {
-        stringBuilder.appendLine(prepisznakyFdf('Ďalšie záznamy:'));
+        stringBuilder.appendLine(prepisznakyFdf643('Ďalšie záznamy:'));
         for (var i = 6; i < polesekcii1.length; i++) {
-            stringBuilder.appendLine(prepisznakyFdf(
+            stringBuilder.appendLine(prepisznakyFdf643(
                 'Kód štátu: ' + $('#odd13kod_Repeating_' + i).val().substr(0, 3) +
                 '\t§ ' + $('#odd13Par_Repeating_' + i).val() + ' ods. ' + $('#odd13Ods_Repeating_' + i).val() + ' písm. ' + $('#odd13Pism_Repeating_' + i).val() +
                 '\tPríjmy: ' + celacast($('#odd13Prijmy_Repeating_' + i).val()) + ',' + desatinnacast($('#odd13Prijmy_Repeating_' + i).val(), 2) +
@@ -3129,11 +3185,11 @@ function createMainFdf() {
     }
 
 
-    var polesekcii2 = $("[id^='layoutRow41819']");
+    var polesekcii2 = $("[id^='layoutRow43486']");
     if (polesekcii2.length > 4) {
-        stringBuilder.appendLine(prepisznakyFdf('\nĎalšie vyživované deti:'));
+        stringBuilder.appendLine(prepisznakyFdf643((polesekcii1.length > 6 ? '\n' : '') + 'Ďalšie vyživované deti:'));
         for (var i = 4; i < polesekcii2.length; i++) {
-            var line = prepisznakyFdf('Priezvisko a meno: ' + $('#r33Priezvisko_1_Repeating_' + i).val() + ', Rodné číslo: ' + $('#r33RodCislo_2a_Repeating_' + i).val() + ' / ' +
+            var line = prepisznakyFdf643('Priezvisko a meno: ' + $('#r33Priezvisko_1_Repeating_' + i).val() + ', Rodné číslo: ' + $('#r33RodCislo_2a_Repeating_' + i).val() + ' / ' +
                 $('#r33RodCislo_2b_Repeating_' + i).val() + ', Mesiace: ' +
                 ($('#cbM00_1_Repeating_' + i).is(':checked') ? '1 - 12, ' : '') +
                 ($('#cbM01_1_Repeating_' + i).is(':checked') ? '1, ' : '') +
@@ -3154,25 +3210,25 @@ function createMainFdf() {
     }
 
     if (polesekcii2.length > 4 || polesekcii1.length > 6)
-        stringBuilder.appendLine('\r' + prepisznakyFdf($('#taZaznamy').val()) + ')/T (zaznam2)>>');
+        stringBuilder.appendLine('\r' + prepisznakyFdf643($('#taZaznamy').val()) + ')/T (zaznam2)>>');
     else
-        stringBuilder.appendLine(prepisznakyFdf($('#taZaznamy').val()) + ')/T (zaznam2)>>');
+        stringBuilder.appendLine(prepisznakyFdf643($('#taZaznamy').val()) + ')/T (zaznam2)>>');
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t154').val()) + ')/T (154)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t154').val()) + ')/T (154)>>');
 
 
     if (!!$('#dtpDatumSpravneUplne').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSpravneUplne').val().split(".")[0]) + ')/T (XIIIdatum1)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSpravneUplne').val().split(".")[0]) + ')/T (XIIIdatum1)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIIIdatum1)>>');
     }
     if (!!$('#dtpDatumSpravneUplne').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSpravneUplne').val().split(".")[1]) + ')/T (XIIIdatum2)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSpravneUplne').val().split(".")[1]) + ')/T (XIIIdatum2)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIIIdatum2)>>');
     }
     if (!!$('#dtpDatumSpravneUplne').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSpravneUplne').val().split(".")[2].substr(2, 2)) + ')/T (XIIIdatum3)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSpravneUplne').val().split(".")[2].substr(2, 2)) + ')/T (XIIIdatum3)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIIIdatum3)>>');
     }
@@ -3184,27 +3240,27 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /V (' + ($('#cbPoukazkaDB').is(':checked') ? 'X' : '') + ')/T (XIVd)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbUcetDB').is(':checked') ? 'X' : '') + ')/T (XIVe)>>');
     stringBuilder.appendLine('    << /V (' + ($('#cbUcetZah').is(':checked') ? 'X' : '') + ')/T (XIVf)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbIBAN').val()) + ')/T (XIVg)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbIBAN').val()) + ')/T (XIVg)>>');
 
     if (!!$('#dtpDatumDB').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDB').val().split(".")[0]) + ')/T (XIVdatum1)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDB').val().split(".")[0]) + ')/T (XIVdatum1)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIVdatum1)>>');
     }
     if (!!$('#dtpDatumDB').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDB').val().split(".")[1]) + ')/T (XIVdatum2)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDB').val().split(".")[1]) + ')/T (XIVdatum2)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIVdatum2)>>');
     }
     if (!!$('#dtpDatumDB').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumDB').val().split(".")[2].substr(2, 2)) + ')/T (XIVdatum3)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumDB').val().split(".")[2].substr(2, 2)) + ')/T (XIVdatum3)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (XIVdatum3)>>');
     }
 
-    var lr = $("[id^='layoutRow41835']");
+    var lr = $("[id^='layoutRow43502']");
     var pocetFdfStran = lr.length;
-    var lrAkt = $("#layoutRow41835");
+    var lrAkt = $("#layoutRow43502");
     var isProjectEmpty = emptyProject(lrAkt);
 
     if (isProjectEmpty)
@@ -3234,9 +3290,9 @@ function createMainFdf() {
     var pole2 = lrAkt.find("[id='Pri1r1Odp']").val();
 
     stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (0.t21)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (0.t21d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (0.t21d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (0.t31)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (0.t31d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (0.t31d)>> ');
 
     var datumVal = lrAkt.find("[id='Pri1r2DatumOd']");
     vratFDFDatum(datumVal, "0.t12a", "0.t12b", "0.t12c", stringBuilder);
@@ -3248,9 +3304,9 @@ function createMainFdf() {
     var pole2 = lrAkt.find("[id='Pri1r2Odp']").val();
 
     stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (0.t22)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (0.t22d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (0.t22d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (0.t32)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (0.t32d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (0.t32d)>> ');
 
     var datumVal = lrAkt.find("[id='Pri1r3DatumOd']");
     vratFDFDatum(datumVal, "0.t13a", "0.t13b", "0.t13c", stringBuilder);
@@ -3262,9 +3318,9 @@ function createMainFdf() {
     var pole2 = lrAkt.find("[id='Pri1r3Odp']").val();
 
     stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (0.t23)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (0.t23d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (0.t23d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (0.t33)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (0.t33d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (0.t33d)>> ');
 
     var datumVal = lrAkt.find("[id='Pri1r4DatumOd']");
     vratFDFDatum(datumVal, "0.t14a", "0.t14b", "0.t14c", stringBuilder);
@@ -3276,9 +3332,9 @@ function createMainFdf() {
     var pole2 = lrAkt.find("[id='Pri1r4Odp']").val();
 
     stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (0.t24)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (0.t24d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (0.t24d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (0.t34)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (0.t34d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (0.t34d)>> ');
 
     var datumVal = lrAkt.find("[id='Pri1r5DatumOd']");
     vratFDFDatum(datumVal, "0.t15a", "0.t15b", "0.t15c", stringBuilder);
@@ -3290,25 +3346,25 @@ function createMainFdf() {
     var pole2 = lrAkt.find("[id='Pri1r5Odp']").val();
 
     stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (0.t25)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (0.t25d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (0.t25d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (0.t35)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (0.t35d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (0.t35d)>> ');
 
     var pole6 = lrAkt.find("[id='Pri1r6']").val();
     stringBuilder.appendLine('      << /V (' + celacast(pole6) + ')/T (0.t36)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole6) + ')/T (0.t36d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole6, 2) + ')/T (0.t36d)>> ');
 
-    stringBuilder.appendLine('      << /V (' + prepisznakyFdf(lrAkt.find("[id^='CieleProjektu']").val()) + ')/T (0.ciele)>> ');
+    stringBuilder.appendLine('      << /V (' + prepisznakyFdf643(lrAkt.find("[id^='CieleProjektu']").val()) + ')/T (0.ciele)>> ');
 
     var pole7 = lrAkt.find("[id='Pri1r7']").val();
     var pole8 = lrAkt.find("[id='Pri1r8']").val();
     var pole9 = lrAkt.find("[id='Pri1r9']").val();
     stringBuilder.appendLine('      << /V (' + celacast(pole7) + ')/T (0.t37)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole7) + ')/T (0.t37d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole7, 2) + ')/T (0.t37d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole8) + ')/T (0.t38)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole8) + ')/T (0.t38d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole8, 2) + ')/T (0.t38d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast(pole9) + ')/T (0.t39)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast(pole9) + ')/T (0.t39d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast(pole9, 2) + ')/T (0.t39d)>> ');
 
     //Priloha 1b
     stringBuilder.appendLine('    << /T (0)/Kids');
@@ -3324,43 +3380,43 @@ function createMainFdf() {
         stringBuilder.appendLine('        [');
 
         if (!!$('#Pri1br' + z + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumOd').val().split(".")[0]) + ')/T (1a)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumOd').val().split(".")[0]) + ')/T (1a)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1a)>>');
         }
         if (!!$('#Pri1br' + z + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumOd').val().split(".")[1]) + ')/T (1b)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumOd').val().split(".")[1]) + ')/T (1b)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1b)>>');
         }
         if (!!$('#Pri1br' + z + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumOd').val().split(".")[2].substr(2, 2)) + ')/T (1c)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumOd').val().split(".")[2].substr(2, 2)) + ')/T (1c)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1c)>>');
         }
 
         if (!!$('#Pri1br' + z + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumDo').val().split(".")[0]) + ')/T (1d)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumDo').val().split(".")[0]) + ')/T (1d)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1d)>>');
         }
         if (!!$('#Pri1br' + z + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumDo').val().split(".")[1]) + ')/T (1e)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumDo').val().split(".")[1]) + ')/T (1e)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1e)>>');
         }
         if (!!$('#Pri1br' + z + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1br' + z + 'DatumDo').val().split(".")[2].substr(2, 2)) + ')/T (1f)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1br' + z + 'DatumDo').val().split(".")[2].substr(2, 2)) + ')/T (1f)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (1f)>>');
         }
 
         stringBuilder.appendLine('      << /V (' + celacast($('#Pri1br' + z + 'Stlpec2').val()) + ')/T (2)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec2').val()) + ')/T (2d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec2').val(), 2) + ')/T (2d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast($('#Pri1br' + z + 'Stlpec3').val()) + ')/T (3)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec3').val()) + ')/T (3d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec3').val(), 2) + ')/T (3d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast($('#Pri1br' + z + 'Stlpec4').val()) + ')/T (4)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec4').val()) + ')/T (4d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br' + z + 'Stlpec4').val(), 2) + ')/T (4d)>> ');
 
         stringBuilder.appendLine('    ]>>');
     }
@@ -3368,13 +3424,13 @@ function createMainFdf() {
     stringBuilder.appendLine('    << /T (b)/Kids');
     stringBuilder.appendLine('        [');
     stringBuilder.appendLine('      << /V (' + celacast($('#Pri1br11Spolu').val()) + ')/T (4)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br11Spolu').val()) + ')/T (4d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br11Spolu').val(), 2) + ')/T (4d)>> ');
     stringBuilder.appendLine('    ]>>');
 
     stringBuilder.appendLine('    << /T (c)/Kids');
     stringBuilder.appendLine('        [');
     stringBuilder.appendLine('      << /V (' + celacast($('#Pri1br12Plan').val()) + ')/T (4)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br12Plan').val()) + ')/T (4d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1br12Plan').val(), 2) + ')/T (4d)>> ');
     stringBuilder.appendLine('    ]>>');
 
 
@@ -3385,47 +3441,47 @@ function createMainFdf() {
     for (var i = 1; i <= 5; i++) {
         Pri1cr1DatumOd
         if (!!$('#Pri1cr' + i + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumOd').val().split(".")[0]) + ')/T (ps' + i + '1a)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumOd').val().split(".")[0]) + ')/T (ps' + i + '1a)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1a)>>');
         }
         if (!!$('#Pri1cr' + i + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumOd').val().split(".")[1]) + ')/T (ps' + i + '1b)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumOd').val().split(".")[1]) + ')/T (ps' + i + '1b)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1b)>>');
         }
         if (!!$('#Pri1cr' + i + 'DatumOd').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumOd').val().split(".")[2].substr(2, 2)) + ')/T (ps' + i + '1c)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumOd').val().split(".")[2].substr(2, 2)) + ')/T (ps' + i + '1c)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1c)>>');
         }
         if (!!$('#Pri1cr' + i + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumDo').val().split(".")[0]) + ')/T (ps' + i + '1d)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumDo').val().split(".")[0]) + ')/T (ps' + i + '1d)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1d)>>');
         }
         if (!!$('#Pri1cr' + i + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumDo').val().split(".")[1]) + ')/T (ps' + i + '1e)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumDo').val().split(".")[1]) + ')/T (ps' + i + '1e)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1e)>>');
         }
         if (!!$('#Pri1cr' + i + 'DatumDo').val()) {
-            stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#Pri1cr' + i + 'DatumDo').val().split(".")[2].substr(2, 2)) + ')/T (ps' + i + '1f)>>');
+            stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#Pri1cr' + i + 'DatumDo').val().split(".")[2].substr(2, 2)) + ')/T (ps' + i + '1f)>>');
         } else {
             stringBuilder.appendLine('    << /V ()/T (ps' + i + '1f)>>');
         }
 
         stringBuilder.appendLine('        << /V (' + celacast($('#Pri1cr' + i + 'Stlpec2').val()) + ')/T (ps' + i + '2)>>    ');
-        stringBuilder.appendLine('        << /V (' + desatinnacast($('#Pri1cr' + i + 'Stlpec2').val()) + ')/T (ps' + i + '2d)>>    ');
+        stringBuilder.appendLine('        << /V (' + desatinnacast($('#Pri1cr' + i + 'Stlpec2').val(), 2) + ')/T (ps' + i + '2d)>>    ');
         stringBuilder.appendLine('        << /V (' + celacast($('#Pri1cr' + i + 'Stlpec3').val()) + ')/T (ps' + i + '3)>>    ');
-        stringBuilder.appendLine('        << /V (' + desatinnacast($('#Pri1cr' + i + 'Stlpec3').val()) + ')/T (ps' + i + '3d)>>    ');
+        stringBuilder.appendLine('        << /V (' + desatinnacast($('#Pri1cr' + i + 'Stlpec3').val(), 2) + ')/T (ps' + i + '3d)>>    ');
     }
     stringBuilder.appendLine('      << /V (' + celacast($('#Pri1cr6Stlpec3').val()) + ')/T (ps63)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr6Stlpec3').val()) + ')/T (ps63d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr6Stlpec3').val(), 2) + ')/T (ps63d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast($('#Pri1cr7Stlpec3').val()) + ')/T (ps73)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr7Stlpec3').val()) + ')/T (ps73d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr7Stlpec3').val(), 2) + ')/T (ps73d)>> ');
     stringBuilder.appendLine('      << /V (' + celacast($('#Pri1cr8Stlpec3').val()) + ')/T (ps83)>> ');
-    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr8Stlpec3').val()) + ')/T (ps83d)>> ');
+    stringBuilder.appendLine('      << /V (' + desatinnacast($('#Pri1cr8Stlpec3').val(), 2) + ')/T (ps83d)>> ');
 
 
     // Priloha 2
@@ -3501,10 +3557,12 @@ function createMainFdf() {
     // Priloha 3
 
     for (var i = 1; i <= 14; i++) {
-        
-        stringBuilder.appendLine('    << /V (' + celacast($('#tbPr3_' + (i < 10 ? '0' + i : i)).val()) + ')/T (vozd' + (i < 10 ? '0' + i : i) + ')>>');
-        stringBuilder.appendLine('    << /V (' + desatinnacast($('#tbPr3_' + (i < 10 ? '0' + i : i)).val(), 2) + ')/T (vozd' + (i < 10 ? '0' + i : i) + 'd)>>');
-
+        var riadokPr3 = i < 10 ? '0' + i : i;
+        var hodnotaPr3 = $('#tbPr3_' + riadokPr3).val();
+        stringBuilder.appendLine('    << /V (' + celacast(hodnotaPr3) + ')/T (vozd' + riadokPr3 + ')>>');
+        if (i != 4) {
+            stringBuilder.appendLine('    << /V (' + desatinnacast(hodnotaPr3, 2) + ')/T (vozd' + riadokPr3 + 'd)>>');
+        }
     }
 
     // Priloha 4
@@ -3546,23 +3604,25 @@ function createMainFdf() {
 
 
     if (!!$('#dtpDatumSoc').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSoc').val().split(".")[0]) + ')/T (szpdatum1)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSoc').val().split(".")[0]) + ')/T (szpdatum1)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (szpdatum1)>>');
     }
     if (!!$('#dtpDatumSoc').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSoc').val().split(".")[1]) + ')/T (szpdatum2)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSoc').val().split(".")[1]) + ')/T (szpdatum2)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (szpdatum2)>>');
     }
     if (!!$('#dtpDatumSoc').val()) {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#dtpDatumSoc').val().split(".")[2].substr(2, 2)) + ')/T (szpdatum3)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#dtpDatumSoc').val().split(".")[2].substr(2, 2)) + ')/T (szpdatum3)>>');
     } else {
         stringBuilder.appendLine('    << /V ()/T (szpdatum3)>>');
     }
 
+    appendSportFdf(stringBuilder, $('#layoutRow43595'));
+
     stringBuilder.appendLine(' ]');
-    stringBuilder.appendLine(' /F (form.621.DPFOB-25-print-save.pdf)');
+    stringBuilder.appendLine(' /F (form.643.DPFOB-26-print-save.pdf)');
     stringBuilder.appendLine(' /ID [ <f09672f5777c7363de522b1b240fe891><e243d0a3dc18e99c15162168ae4276d6>]');
     stringBuilder.appendLine(' >>');
     stringBuilder.appendLine('>>');
@@ -3582,35 +3642,36 @@ function createpotvrdenie() {
     stringBuilder.appendLine('<< /FDF');
     stringBuilder.appendLine('<< /Fields');
     stringBuilder.appendLine('[');
-    stringBuilder.appendLine('    << /V(' + prepisznakyFdf('Tlačivo vytlačené z Portálu FS') + ')/T (print)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbRok').val()) + ')/T (rok)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPriezvisko4').val()) + ')/T (Priezvisko)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbMeno5').val()) + ')/T (Meno)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#cmbDic1').val()) + ')/T (DIC)>>');
+    stringBuilder.appendLine('    << /V(' + prepisznakyFdf643('Tlačivo vytlačené z Portálu FS') + ')/T (print)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbRok').val()) + ')/T (rok)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPriezvisko4').val()) + ')/T (Priezvisko)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbMeno5').val()) + ')/T (Meno)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#cmbDic1').val()) + ')/T (DIC)>>');
 
     if ($('#tbUlica7').val() != '' || $('#tbCisloDomu8').val() != '' || $('#tbPSC9').val() != '' || $('#tbObec10').val() != '' || $('#tbStat11').val() != '') {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbUlica7').val() + ' ' + $('#tbCisloDomu8').val()) + ')/T (Ulica)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPSC9').val()) + ')/T (PSC)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbObec10').val()) + ')/T (Obec)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbStat11').val()) + ')/T (Stat)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbUlica7').val() + ' ' + $('#tbCisloDomu8').val()) + ')/T (Ulica)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPSC9').val()) + ')/T (PSC)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbObec10').val()) + ')/T (Obec)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbStat11').val()) + ')/T (Stat)>>');
     }
     else {
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbUlica14').val() + ' ' + $('#tbCisloDomu15').val()) + ')/T (Ulica)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbPSC16').val()) + ')/T (PSC)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#tbObec17').val()) + ')/T (Obec)>>');
-        stringBuilder.appendLine('    << /V (' + prepisznakyFdf('SK') + ')/T (Stat)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbUlica14').val() + ' ' + $('#tbCisloDomu15').val()) + ')/T (Ulica)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPSC16').val()) + ')/T (PSC)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbObec17').val()) + ')/T (Obec)>>');
+        stringBuilder.appendLine('    << /V (' + prepisznakyFdf643('SK') + ')/T (Stat)>>');
     }
 
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t68').val()) + ')/T (r68)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t80').val()) + ')/T (r80)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t94').val()) + ')/T (r94)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t68').val()) + ')/T (r68)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t80').val()) + ')/T (r80)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t94').val()) + ')/T (r94)>>');
     var sucet = Number($('#tbPr2_07').val()) + Number($('#tbPr2_25').val());
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf(sucet ? sucet.toFixed(2) : sucet) + ')/T (r07)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t116').val()) + ')/T (r116)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t135').val()) + ')/T (r135)>>');
-    stringBuilder.appendLine('    << /V (' + prepisznakyFdf($('#t136').val()) + ')/T (r136)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643(sucet ? sucet.toFixed(2) : sucet) + ')/T (r07)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#tbPr3_03').val()) + ')/T (r03)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t116').val()) + ')/T (r116)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t135').val()) + ')/T (r135)>>');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643($('#t136').val()) + ')/T (r136)>>');
     stringBuilder.appendLine(' ]');
-    stringBuilder.appendLine(' /F (form.621.DPFOB-25-potvrdenie-print-save.pdf)');
+    stringBuilder.appendLine(' /F (form.643.DPFOB-26-potvrdenie-print-save.pdf)');
     stringBuilder.appendLine(' /ID [ <b310ccfdb26d1b632b562cd598a3cb97><50178e60984b848bcecd3e9e265bf14a>]');
     stringBuilder.appendLine(' >>');
     stringBuilder.appendLine('>>');
@@ -3630,14 +3691,14 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
     stringBuilder.appendLine('<< /FDF');
     stringBuilder.appendLine('  << /Fields');
     stringBuilder.appendLine('    [');
-    stringBuilder.appendLine('    << /V(' + prepisznakyFdf('Tlačivo vytlačené z Portálu FS', false) + ')/T (print)>>');
+    stringBuilder.appendLine('    << /V(' + prepisznakyFdf643('Tlačivo vytlačené z Portálu FS', false) + ')/T (print)>>');
 
-    var lr = $("[id^='layoutRow41835_']");
+    var lr = $("[id^='layoutRow43502_']");
     var pocetFdfStran = lr.length + 1;
     var boolJePlne = false;
 
     if (pocetFdfStran == 1 && davka == 1) {
-        var pomSekciaNaKOntrolu = $("[id='layoutRow41835_Repeating_1']");
+        var pomSekciaNaKOntrolu = $("[id='layoutRow43502_Repeating_1']");
         var arrayPoli = new Array();
 
         arrayPoli.push(pomSekciaNaKOntrolu.find("[id^='Pri1r1DatumOd']").val());
@@ -3673,7 +3734,7 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
     else {
         boolJePlne = true;
     }
-    stringBuilder.appendLine('      << /V (' + $("#cmbDic1").val() + ')/T (dic)>> ');
+    stringBuilder.appendLine('      << /V (' + prepisznakyFdf643($("#cmbDic1").val()) + ')/T (dic)>> ');
 
     if (boolJePlne) {
         stringBuilder.appendLine('      << /V (' + pocetFdfStran + ')/T (PocetProjektov)>> ');
@@ -3685,14 +3746,14 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
     stringBuilder.appendLine('      << /V (1)/T (akt)>>');
     stringBuilder.appendLine('      << /V (' + ((koniecsekcii - zaciatoksekcii) + 1) + ')/T (pocet)>>');
 
-    for (var h = zaciatoksekcii; h <= koniecsekcii; h++) {
+    for (var h = zaciatoksekcii; h < zaciatoksekcii + pocetmaxstran; h++) {
         stringBuilder.appendLine('      << /T (' + (h - zaciatoksekcii + 1) + ')/Kids');
         stringBuilder.appendLine('        [');
 
-        var lrAkt = lr.eq(h - 1);
+        var lrAkt = h <= koniecsekcii ? lr.eq(h - 1) : $();
 
         if (boolJePlne) {
-            stringBuilder.appendLine('      << /V (' + lrAkt.find("[id^='ProjektCislo']").val() + ')/T (ProjektCislo)>>');
+            stringBuilder.appendLine('      << /V (' + (lrAkt.find("[id^='ProjektCislo']").val() || '') + ')/T (ProjektCislo)>>');
         }
         else {
             stringBuilder.appendLine('      << /V ()/T (ProjektCislo)>>');
@@ -3708,9 +3769,9 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
         var pole1 = lrAkt.find("[id^='Pri1r1Vyska']").val();
         var pole2 = lrAkt.find("[id^='Pri1r1Odp']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t21)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t21d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t21d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (t31)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (t31d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (t31d)>> ');
 
         var datumVal = lrAkt.find("[id^='Pri1r2DatumOd']");
         vratFDFDatum(datumVal, "t12a", "t12b", "t12c", stringBuilder);
@@ -3719,9 +3780,9 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
         var pole1 = lrAkt.find("[id^='Pri1r2Vyska']").val();
         var pole2 = lrAkt.find("[id^='Pri1r2Odp']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t22)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t22d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t22d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (t32)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (t32d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (t32d)>> ');
 
         var datumVal = lrAkt.find("[id^='Pri1r3DatumOd']");
         vratFDFDatum(datumVal, "t13a", "t13b", "t13c", stringBuilder);
@@ -3730,9 +3791,9 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
         var pole1 = lrAkt.find("[id^='Pri1r3Vyska']").val();
         var pole2 = lrAkt.find("[id^='Pri1r3Odp']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t23)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t23d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t23d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (t33)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (t33d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (t33d)>> ');
 
         var datumVal = lrAkt.find("[id^='Pri1r4DatumOd']");
         vratFDFDatum(datumVal, "t14a", "t14b", "t14c", stringBuilder);
@@ -3741,9 +3802,9 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
         var pole1 = lrAkt.find("[id^='Pri1r4Vyska']").val();
         var pole2 = lrAkt.find("[id^='Pri1r4Odp']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t24)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t24d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t24d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (t34)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (t34d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (t34d)>> ');
 
         var datumVal = lrAkt.find("[id^='Pri1r5DatumOd']");
         vratFDFDatum(datumVal, "t15a", "t15b", "t15c", stringBuilder);
@@ -3752,30 +3813,30 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
         var pole1 = lrAkt.find("[id^='Pri1r5Vyska']").val();
         var pole2 = lrAkt.find("[id^='Pri1r5Odp']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t25)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t25d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t25d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole2) + ')/T (t35)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2) + ')/T (t35d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole2, 2) + ')/T (t35d)>> ');
 
         var pole1 = lrAkt.find("[id^='Pri1r6']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole1) + ')/T (t36)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1) + ')/T (t36d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole1, 2) + ')/T (t36d)>> ');
 
-        stringBuilder.appendLine('      << /V (' + prepisznakyFdf(lrAkt.find("[id^='CieleProjektu']").val()) + ')/T (ciele)>> ');
+        stringBuilder.appendLine('      << /V (' + prepisznakyFdf643(lrAkt.find("[id^='CieleProjektu']").val() || '') + ')/T (ciele)>> ');
 
         var pole7 = lrAkt.find("[id^='Pri1r7']").val();
         var pole8 = lrAkt.find("[id^='Pri1r8']").val();
         var pole9 = lrAkt.find("[id^='Pri1r9']").val();
         stringBuilder.appendLine('      << /V (' + celacast(pole7) + ')/T (t37)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole7) + ')/T (t37d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole7, 2) + ')/T (t37d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole8) + ')/T (t38)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole8) + ')/T (t38d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole8, 2) + ')/T (t38d)>> ');
         stringBuilder.appendLine('      << /V (' + celacast(pole9) + ')/T (t39)>> ');
-        stringBuilder.appendLine('      << /V (' + desatinnacast(pole9) + ')/T (t39d)>> ');
+        stringBuilder.appendLine('      << /V (' + desatinnacast(pole9, 2) + ')/T (t39d)>> ');
         stringBuilder.appendLine('        ]>>');
     }
 
     stringBuilder.appendLine('    ]');
-    stringBuilder.appendLine('    /F (form.621.DPFOB-25-priloha10-print-save.pdf)');
+    stringBuilder.appendLine('    /F (form.643.DPFOB-26-priloha10-print-save.pdf)');
     stringBuilder.appendLine('    /ID [ <ddc3355b1fd2420733ea3739a242e02a><25cb8633995744a5a35366d96be3d877>]');
     stringBuilder.appendLine('  >> ');
     stringBuilder.appendLine('>> ');
@@ -3787,24 +3848,83 @@ function createopakovaneNfdf(davka, zaciatoksekcii, koniecsekcii, pocetsekciinas
     return stringBuilder.string();
 }
 
+function createSportNfdf() {
+    var fdfObsah = new Array();
+    var pocetvsetkychsekcii = $("[id^='layoutRow43595_Repeating_']").length;
+    var pocetmaxstran = 10;
+    var davka = 0;
+    for (var t = 1; t <= pocetvsetkychsekcii; t += pocetmaxstran) {
+        davka++;
+        var r = Math.min(pocetvsetkychsekcii, t + pocetmaxstran - 1);
+        fdfObsah[davka - 1] = createopakovaneNfdfSport(t, r);
+    }
+    return fdfObsah;
+}
+
+function createopakovaneNfdfSport(zaciatoksekcii, koniecsekcii) {
+    isFdfUpper = true;
+    stringBuilder = new $.StringBuilder();
+    stringBuilder.appendLine('%FDF-1.2');
+    stringBuilder.appendLine('%âăĎÓ');
+    stringBuilder.appendLine('1 0 obj');
+    stringBuilder.appendLine('<< /FDF');
+    stringBuilder.appendLine('  << /Fields');
+    stringBuilder.appendLine('    [');
+    stringBuilder.appendLine('    << /V (' + prepisznakyFdf643('Tlačivo vytlačené z Portálu FS', false) + ')/T (print)>>');
+    stringBuilder.appendLine('      << /V (' + prepisznakyFdf643($('#cmbDic1').val()) + ')/T (dic)>>');
+    stringBuilder.appendLine('      << /V (1)/T (akt)>>');
+    stringBuilder.appendLine('      << /V (' + ((koniecsekcii - zaciatoksekcii) + 1) + ')/T (pocet)>>');
+
+    var lr = $("[id^='layoutRow43595_Repeating_']");
+    for (var h = zaciatoksekcii; h < zaciatoksekcii + 10; h++) {
+        stringBuilder.appendLine('      << /T (' + (h - zaciatoksekcii + 1) + ')/Kids');
+        stringBuilder.appendLine('        [');
+        appendSportFdf(stringBuilder, h <= koniecsekcii ? lr.eq(h - 1) : $());
+        stringBuilder.appendLine('        ]>>');
+    }
+
+    stringBuilder.appendLine('    ]');
+    stringBuilder.appendLine('    /F (form.643.DPFOB-26-priloha2-10-print-save.pdf)');
+    stringBuilder.appendLine('  >>');
+    stringBuilder.appendLine('>>');
+    stringBuilder.appendLine('endobj');
+    stringBuilder.appendLine('trailer');
+    stringBuilder.appendLine('<< /Root 1 0 R >>');
+    stringBuilder.appendLine('%%EOF');
+    return stringBuilder.string();
+}
+
+function appendSportFdf(sB, lrOrg) {
+    vratFDFDatum(lrOrg.find("[id^='DatumPril1c']"), 'so-den', 'so-mesiac', 'so-rok', sB);
+    sB.appendLine('    << /V (' + prepisznakyFdf643(lrOrg.find("[id^='tbicoPril1c']").val() || '') + ')/T (so-ico)>>');
+    var idNazov = lrOrg.find("[id^='tbNazovPril1c']").attr('id');
+    var nazov = !!idNazov ? divideRows(2, idNazov) : ['', ''];
+    sB.appendLine('    << /V (' + prepisznakyFdf643(nazov[0], false) + ')/T (so-nazov1)>>');
+    sB.appendLine('    << /V (' + prepisznakyFdf643(nazov[1], false) + ')/T (so-nazov2)>>');
+    sB.appendLine('    << /V (' + prepisznakyFdf643(lrOrg.find("[id^='tbUlicaPril1c']").val() || '') + ')/T (so-ulica)>>');
+    sB.appendLine('    << /V (' + prepisznakyFdf643(lrOrg.find("[id^='tbCisloDomuPril1c']").val() || '') + ')/T (so-cislo)>>');
+    sB.appendLine('    << /V (' + prepisznakyFdf643(lrOrg.find("[id^='tbPSCPril1c']").val() || '') + ')/T (so-psc)>>');
+    sB.appendLine('    << /V (' + prepisznakyFdf643(lrOrg.find("[id^='tbObecPril1c']").val() || '') + ')/T (so-obec)>>');
+}
+
 function vratFDFDatum(pole, d1, d2, d3, sB) {
     var textFDF = "";
     var datumVal = pole.val();
 
     if (!!datumVal) {
-        sB.appendLine('    << /V (' + prepisznakyFdf(datumVal.split(".")[0]) + ')/T (' + d1 + ')>>');
+        sB.appendLine('    << /V (' + prepisznakyFdf643(datumVal.split(".")[0]) + ')/T (' + d1 + ')>>');
     }
     else {
         sB.appendLine('    << /V ()/T (' + d1 + ')>>');
     }
     if (!!datumVal) {
-        sB.appendLine('    << /V (' + prepisznakyFdf(datumVal.split(".")[1]) + ')/T (' + d2 + ')>>');
+        sB.appendLine('    << /V (' + prepisznakyFdf643(datumVal.split(".")[1]) + ')/T (' + d2 + ')>>');
     }
     else {
         sB.appendLine('    << /V ()/T (' + d2 + ')>>');
     }
     if (!!datumVal) {
-        sB.appendLine('    << /V (' + prepisznakyFdf(datumVal.split(".")[2].substr(2, 2)) + ')/T (' + d3 + ')>>');
+        sB.appendLine('    << /V (' + prepisznakyFdf643(datumVal.split(".")[2].substr(2, 2)) + ')/T (' + d3 + ')>>');
     }
     else {
         sB.appendLine('    << /V ()/T (' + d3 + ')>>');
