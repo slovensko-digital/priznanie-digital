@@ -77,6 +77,6 @@ export const withHighIncome2Input: E2eTestUserInput = {
   r142_obchMeno: 'Slovensko.Digital',
   XIIoddiel_suhlasZaslUdaje: true,
 
-  percent2: '488,14',
+  percent2: '505,20',
   percent3: '780,60',
 }

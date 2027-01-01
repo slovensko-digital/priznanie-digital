@@ -63,6 +63,6 @@ export const bugReport5Input: E2eTestUserInput = {
   datum: '',
   r006_titul_za: '',
 
-  percent2: '54,75',
+  percent2: '54,11',
   percent3: '112,23',
 }

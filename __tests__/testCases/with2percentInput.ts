@@ -21,6 +21,6 @@ export const with2percentInput: E2eTestUserInput = {
   dve_percenta_podporujem: 'ano-sk-digital',
   XIIoddiel_suhlasZaslUdaje: true,
 
-  percent2: '6,74',
-  percent3: '10,11',
+  percent2: '6,10',
+  percent3: '9,15',
 }

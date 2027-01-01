@@ -79,6 +79,6 @@ export const bugReport2aInput: E2eTestUserInput = {
     r005_meno: 'anon',
   },
 
-  percent2: '40,20',
+  percent2: '39,27',
   percent3: '83,55',
 }

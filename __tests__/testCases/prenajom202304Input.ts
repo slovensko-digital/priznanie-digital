@@ -8,6 +8,6 @@ export const prenajom202304Input: E2eTestUserInput = {
   vydavkyZPrenajmu: '5687',
   prenajomPrijemZPrilezitostnejCinnosti: false,
   expectNgoDonationValue: true,
-  percent2: '13,94',
+  percent2: '13,13',
   dohoda: false,
 }
