@@ -75,8 +75,8 @@ if ((month >= 1 && month < 4) || date.getFullYear() == TAX_YEAR) {
         'contain.value',
         'Július Renceš',
       )
-      getInputPostpone('ulica').should('contain.value', 'Benková Potôň')
-      getInputPostpone('cislo').should('contain.value', '343')
+      getInputPostpone('ulica').should('contain.value', 'Hlavná ulica')
+      getInputPostpone('cislo').should('contain.value', '343/80')
       getInputPostpone('psc').should('contain.value', '930 36')
       getInputPostpone('obec').should('contain.value', 'Horná Potôň')
       cy.get(`[data-test="stat-select"]`).should('contain.value', 'Slovensko')
