@@ -36,10 +36,19 @@ const partner = (income: string, ownIncome = '0', months = '12') =>
 
 describe('sadzby dane a nezdaniteľné časti 2026', () => {
   test.each([
+    ['0', 0],
+    // limit pasma, o cent viac, o euro viac
     ['43983.32', 8356.83],
+    ['43983.33', 8356.83],
+    ['43984.32', 8357.08],
     ['50000', 9861],
     ['60349.21', 12448.3],
+    ['60349.22', 12448.3],
+    ['60350.21', 12448.6],
+    ['70000', 15343.54],
     ['75010.32', 16846.63],
+    ['75010.33', 16846.63],
+    ['75011.32', 16846.98],
     ['100000', 25593.02],
   ])('r081 - zaklad dane %s', (income, expected) => {
     const result = employment(income)
