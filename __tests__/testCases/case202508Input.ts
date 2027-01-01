@@ -86,7 +86,7 @@ export const case202508Input: E2eTestUserInput = {
   partner_bonus_na_deti: false,
 
   expectNgoDonationValue: true,
-  percent2: '2 867,15',
+  percent2: '3 907,08',
   percent3: '4 300,73',
   r035_uplatnuje_uroky: false,
 }

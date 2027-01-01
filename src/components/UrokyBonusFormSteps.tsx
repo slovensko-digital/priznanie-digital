@@ -262,6 +262,8 @@ const maxPrijem = ({
       return new Decimal(2288).mul(pocet_dlznikov)
     case '2025':
       return new Decimal(2438.4).mul(pocet_dlznikov)
+    case '2026':
+      return new Decimal(2592).mul(pocet_dlznikov)
     default:
       return new Decimal(0)
   }

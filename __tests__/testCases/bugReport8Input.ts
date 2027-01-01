@@ -30,5 +30,5 @@ export const bugReport8Input: E2eTestUserInput = {
   children: [],
 
   expectNgoDonationValue: true,
-  percent2: '36,60',
+  percent2: '35,96',
 }
