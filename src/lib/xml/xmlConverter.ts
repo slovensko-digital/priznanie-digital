@@ -251,7 +251,8 @@ export function convertToJson(taxForm: TaxForm): OutputJson {
     }
   }
 
-  form.dokument.telo.r154 = taxForm.employed || taxForm.dohoda ? '7' : '6'
+  // príloha č. 3 a potvrdenie o príjmoch zo závislej činnosti
+  form.dokument.telo.r154 = taxForm.employed || taxForm.dohoda ? '2' : '1'
 
   if (
     taxForm.mozeZiadatVratitPreplatkyBonusyUroky &&
