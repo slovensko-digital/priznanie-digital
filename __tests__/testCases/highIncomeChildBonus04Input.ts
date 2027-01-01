@@ -2,7 +2,7 @@ import { E2eTestUserInput } from '../../src/types/E2eTestUserInput'
 import { generateRodneCislo } from '../utils/generateRodneCislo'
 
 /**
- * Test case: Child under 15, at threshold 25740€ → full bonus 1200€
+ * Test case: Child under 15, at threshold 27432€ → full bonus 1200€
  *
  * Income breakdown:
  * - SZCO (self-employed) income: t1r10_prijmy = 12000€
@@ -10,12 +10,12 @@ import { generateRodneCislo } from '../utils/generateRodneCislo'
  * - SZCO insurance: 700 + 350 = 1050€
  * - t1r10_vydavky = 7200 + 1050 = 8250€
  * - r045 = 12000 - 8250 = 3750€
- * - Employment (TPP) income: 23050€
+ * - Employment (TPP) income: 24742€
  * - Employment insurance: 1060€
- * - r038 = 23050 - 1060 = 21990€
- * - zakladDane = r038 + r045 = 21990 + 3750 = 25740€
+ * - r038 = 24742 - 1060 = 23682€
+ * - zakladDane = r038 + r045 = 23682 + 3750 = 27432€
  *
- * At the threshold (25740€), no reduction applies.
+ * At the threshold (27432€), no reduction applies.
  *
  * Child: Born 15.07.2015 (age 9-10 in 2025, under 15 whole year)
  * - Full bonus: 12 * 100€ = 1200€
@@ -31,7 +31,7 @@ export const highIncomeChildBonus04Input: E2eTestUserInput = {
 
   // Employment (TPP) income
   employed: true,
-  uhrnPrijmovOdVsetkychZamestnavatelov: '23050',
+  uhrnPrijmovOdVsetkychZamestnavatelov: '24742',
   uhrnPovinnehoPoistnehoNaSocialnePoistenie: '800',
   uhrnPovinnehoPoistnehoNaZdravotnePoistenie: '260',
   uhrnPreddavkovNaDan: '0',

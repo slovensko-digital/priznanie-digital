@@ -14,26 +14,51 @@ import { ChildrenUserInput } from '../types/PageUserInputs'
 import { validateUrokyBonusForm } from './validateUrokyBonusForm'
 
 export const FORM_URL = '/form/form.643.html'
-const NEZDANITELNA_CAST_ZAKLADU = new Decimal(5_753.79)
-const KONSTANTA = 48_441.43
+// 21-násobok platného životného minima (284,13 € k 1.1.2026)
+const NEZDANITELNA_CAST_ZAKLADU = new Decimal(5_966.73)
 const PAUSALNE_VYDAVKY_MAX = 20_000
 
 const DAN_Z_PRIJMU_ZNIZENA_SADZBA_LIMIT = new Decimal(100_000)
 const DAN_Z_PRIJMU_SADZBA_ZNIZENA = new Decimal(0.15)
 const DAN_Z_PRIJMU_SADZBA = new Decimal(0.19)
-const DAN_Z_PRIJMU_SADZBA_ZVYSENA = new Decimal(0.25)
+
+// 154,8-násobok platného životného minima
+const PRVE_DANOVE_PASMO = new Decimal(43_983.32)
+const DANOVE_PASMA = [
+  { od: new Decimal(0), do: PRVE_DANOVE_PASMO, sadzba: DAN_Z_PRIJMU_SADZBA },
+  // 212,4-násobok platného životného minima
+  {
+    od: PRVE_DANOVE_PASMO,
+    do: new Decimal(60_349.21),
+    sadzba: new Decimal(0.25),
+  },
+  // 264-násobok platného životného minima
+  {
+    od: new Decimal(60_349.21),
+    do: new Decimal(75_010.32),
+    sadzba: new Decimal(0.3),
+  },
+  {
+    od: new Decimal(75_010.32),
+    do: new Decimal(Infinity),
+    sadzba: new Decimal(0.35),
+  },
+]
 const MINIMALNA_DAN_NA_ZAPLATENIE = new Decimal(5)
 
 export const MIN_PRIJEM_NA_DANOVY_BONUS_NA_DIETA = 3876
-const MAX_ZAKLAD_DANE = new Decimal(25_426.27)
+// 91,8-násobok platného životného minima
+const MAX_ZAKLAD_DANE = new Decimal(26_083.13)
 
 export const CHILD_RATE_FIFTEEN_AND_YOUNGER = 100
 export const CHILD_RATE_FIFTEEN_AND_OLDER = 50
 const CHILD_BONUS_AGE_DIVIDER = 15
 export const MAX_CHILD_AGE_BONUS = 18
-export const HIGH_INCOME_THRESHOLD = new Decimal(25740)
+// 1,5 × 12 × priemerná mesačná mzda spred dvoch rokov (1 524 € za rok 2024)
+export const HIGH_INCOME_THRESHOLD = new Decimal(27432)
 
-const ZIVOTNE_MINIMUM_NASOBOK = new Decimal(12_110.36)
+// 51,6-násobok platného životného minima
+const ZIVOTNE_MINIMUM_NASOBOK = new Decimal(14_661.11)
 
 export const OSLOBODENIE_PRENAJOM_A_PRILZ_CINNOSTI = 500
 
@@ -45,16 +70,17 @@ const POCET_MESIACOV = 12
 
 export const RODNE_CISLO_DLZKA = 13
 
-// 63,4-násobok platného životného minima
-const ZVYHODNENIE_NA_PARTNERA = new Decimal(17_370.97)
-export const PARTNER_MAX_ODPOCET = new Decimal(5_260.61)
+// 70,8-násobok platného životného minima
+const ZVYHODNENIE_NA_PARTNERA = new Decimal(20_116.4)
+// 19,2-násobok platného životného minima
+export const PARTNER_MAX_ODPOCET = new Decimal(5_455.3)
 export const TAX_YEAR = 2026
 export const MIN_2_PERCENT_CALCULATED_DONATION = 3
 export const UROKY_POCET_ROKOV = 5
 // do 2024 iba 400 od 2024 1200
 const DANOVY_BONUS_NA_ZAPLATENE_UROKY = 400
 const DANOVY_BONUS_NA_ZAPLATENE_UROKY_2024 = 1200
-const HRANICA_ZDANITELNEHO_PRIJMU = new Decimal(2_876.9)
+const HRANICA_ZDANITELNEHO_PRIJMU = new Decimal(2_983.37)
 const HRANICA_PRIJMU_ZO_SLOVENSKA = new Decimal(0.9)
 
 export enum Months {
@@ -164,6 +190,16 @@ const uzatvorenie_zmluvy_datum = (input: TaxFormUserInput) => {
   const rok = Number.parseInt(input.uroky_zmluva_rok_uzatvorenia, 10)
   return new Date(rok, mesiac - 1, den)
 }
+
+/** Daň zo základu dane podľa pásiem, každé pásmo sa zaokrúhľuje samostatne */
+const danPodlaPasiem = (zakladDane: Decimal): Decimal =>
+  DANOVE_PASMA.reduce((dan, pasmo) => {
+    const zakladVPasme = Decimal.max(
+      0,
+      Decimal.min(zakladDane, pasmo.do).minus(pasmo.od),
+    )
+    return dan.plus(round(zakladVPasme.times(pasmo.sadzba)))
+  }, new Decimal(0))
 
 export function calculate(input: TaxFormUserInput): TaxForm {
   /** Combine default vaules with user input */
@@ -442,7 +478,7 @@ export function calculate(input: TaxFormUserInput): TaxForm {
           Decimal.max(
             0,
             new Decimal(ZIVOTNE_MINIMUM_NASOBOK).minus(
-              round(this.r072_pred_znizenim.div(4)),
+              round(this.r072_pred_znizenim.div(3)),
             ),
           ),
         )
@@ -452,9 +488,9 @@ export function calculate(input: TaxFormUserInput): TaxForm {
     },
     get r074_znizenie_partner() {
       if (this.r032_uplatnujem_na_partnera && this.r072_pred_znizenim.gt(0)) {
-        if (this.r072_pred_znizenim.gt(KONSTANTA)) {
+        if (this.r072_pred_znizenim.gt(PRVE_DANOVE_PASMO)) {
           const zaklad = ZVYHODNENIE_NA_PARTNERA.minus(
-            round(this.r072_pred_znizenim.times(0.25)),
+            round(this.r072_pred_znizenim.div(3)),
           )
           const zakladZinzenyOPartnerovPrijem = zaklad.minus(
             Decimal.max(this.r032_partner_vlastne_prijmy, 0),
@@ -511,22 +547,7 @@ export function calculate(input: TaxFormUserInput): TaxForm {
       return round(this.r078_zaklad_dane_zo_zamestnania.plus(this.r065))
     },
     get r081() {
-      if (this.r080_zaklad_dane_celkovo.isZero()) {
-        return new Decimal(0)
-      }
-
-      if (this.r080_zaklad_dane_celkovo.lte(KONSTANTA)) {
-        return round(this.r080_zaklad_dane_celkovo.times(DAN_Z_PRIJMU_SADZBA))
-      }
-      const danZPrvejCasti = round(
-        new Decimal(KONSTANTA).times(DAN_Z_PRIJMU_SADZBA),
-      )
-      const toCoPrevysuje = this.r080_zaklad_dane_celkovo.minus(KONSTANTA)
-      return round(
-        danZPrvejCasti.plus(
-          round(toCoPrevysuje.times(DAN_Z_PRIJMU_SADZBA_ZVYSENA)),
-        ),
-      )
+      return danPodlaPasiem(this.r080_zaklad_dane_celkovo)
     },
     get r090() {
       return round(this.r081)
@@ -549,37 +570,10 @@ export function calculate(input: TaxFormUserInput): TaxForm {
       return round(this.t1r10_prijmy)
     },
     get r096() {
-      if (this.r094.lessThan(0)) {
-        return new Decimal(0)
-      }
-
       if (this.r095.lte(DAN_Z_PRIJMU_ZNIZENA_SADZBA_LIMIT)) {
         return round(this.r094.times(DAN_Z_PRIJMU_SADZBA_ZNIZENA))
       }
-
-      if (this.r095.greaterThan(DAN_Z_PRIJMU_ZNIZENA_SADZBA_LIMIT)) {
-        if (this.r094.lessThanOrEqualTo(KONSTANTA)) {
-          return round(this.r094.times(DAN_Z_PRIJMU_SADZBA))
-        }
-        if (this.r094.greaterThan(KONSTANTA)) {
-          const a = round(new Decimal(KONSTANTA).times(DAN_Z_PRIJMU_SADZBA))
-          const b = this.r094.minus(KONSTANTA)
-          const c = round(b.times(DAN_Z_PRIJMU_SADZBA_ZVYSENA))
-          return round(a.plus(c))
-        }
-      }
-
-      if (this.r094.lte(KONSTANTA)) {
-        return round(this.r094.times(DAN_Z_PRIJMU_SADZBA))
-      } else {
-        return round(
-          new Decimal(KONSTANTA)
-            .times(DAN_Z_PRIJMU_SADZBA)
-            .plus(
-              this.r094.minus(KONSTANTA).times(DAN_Z_PRIJMU_SADZBA_ZVYSENA),
-            ),
-        )
-      }
+      return danPodlaPasiem(this.r094)
     },
     get r105() {
       return round(this.r096)
@@ -635,7 +629,7 @@ export function calculate(input: TaxFormUserInput): TaxForm {
       let danovyBonus = new Decimal(0)
       let nevyuzityDanovyBonus = new Decimal(0)
 
-      // High-income reduction algorithm (when zakladDane > 25740)
+      // High-income reduction algorithm (when zakladDane > HIGH_INCOME_THRESHOLD)
       if (zakladDane.greaterThan(HIGH_INCOME_THRESHOLD)) {
         const basePom = zakladDane.minus(HIGH_INCOME_THRESHOLD).div(10).div(12)
 

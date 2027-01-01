@@ -2,7 +2,7 @@ import { E2eTestUserInput } from '../../src/types/E2eTestUserInput'
 import { generateRodneCislo } from '../utils/generateRodneCislo'
 
 /**
- * Test case: Two children (under 15 + 15-17), income (zakladDane) 30740€ → bonus 800€
+ * Test case: Two children (under 15 + 15-17), income (zakladDane) 32432€ → bonus 800€
  *
  * Income breakdown:
  * - SZCO (self-employed) income: t1r10_prijmy = 15000€
@@ -10,19 +10,19 @@ import { generateRodneCislo } from '../utils/generateRodneCislo'
  * - SZCO insurance: 800 + 400 = 1200€
  * - t1r10_vydavky = 9000 + 1200 = 10200€
  * - r045 = 15000 - 10200 = 4800€
- * - Employment (TPP) income: 27200€
+ * - Employment (TPP) income: 28892€
  * - Employment insurance: 1260€
- * - r038 = 27200 - 1260 = 25940€
- * - zakladDane = r038 + r045 = 25940 + 4800 = 30740€
+ * - r038 = 28892 - 1260 = 27632€
+ * - zakladDane = r038 + r045 = 27632 + 4800 = 32432€
  *
  * Child 1: Born 15.07.2015 (age 9-10 in 2025, under 15 whole year)
  * - Full bonus without reduction: 12 * 100€ = 1200€
- * - Reduction: (30740 - 25740) / 10 / 12 * 12 = 500€
+ * - Reduction: (32432 - 27432) / 10 / 12 * 12 = 500€
  * - Final bonus: 1200 - 500 = 700€
  *
  * Child 2: Born 15.03.2008 (age 16-17 in 2025, 15+ whole year)
  * - Full bonus without reduction: 12 * 50€ = 600€
- * - Reduction: (30740 - 25740) / 10 / 12 * 12 = 500€
+ * - Reduction: (32432 - 27432) / 10 / 12 * 12 = 500€
  * - Final bonus: max(0, 600 - 500) = 100€
  *
  * Total: 700 + 100 = 800€
@@ -36,7 +36,7 @@ export const highIncomeChildBonus03Input: E2eTestUserInput = {
 
   // Employment (TPP) income
   employed: true,
-  uhrnPrijmovOdVsetkychZamestnavatelov: '27200',
+  uhrnPrijmovOdVsetkychZamestnavatelov: '28892',
   uhrnPovinnehoPoistnehoNaSocialnePoistenie: '950',
   uhrnPovinnehoPoistnehoNaZdravotnePoistenie: '310',
   uhrnPreddavkovNaDan: '0',

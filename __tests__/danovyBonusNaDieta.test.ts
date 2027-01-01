@@ -34,13 +34,14 @@ const childNovTaxYear = generateRodneCislo({
 /**
  * Tests for daňový bonus na vyživované dieťa based on official FAQ examples
  * from the Slovak Financial Administration (Daňový úrad) for tax year 2025.
+ * Expected values of the high-income examples use the 2026 threshold.
  * https://podpora.financnasprava.sk/790897-Da%C5%88ov%C3%BD-bonus-na-vy%C5%BEivovan%C3%A9-die%C5%A5a-za-rok-2025
  *
  * Key rules:
  * - 100€/month for children under 15
  * - 50€/month for children aged 15-17
  * - Percentage cap based on child count: 1→29%, 2→36%, 3→43%, 4→50%, 5→57%, 6+→64%
- * - High-income reduction when základ dane > 25,740€ (1.5× average wage ×12)
+ * - High-income reduction when základ dane > 27,432€ (1.5× average wage ×12)
  */
 
 /** Helper to build a test input with employment income only */
@@ -184,12 +185,12 @@ describe('Daňový bonus na dieťa – official FAQ examples (2025)', () => {
   /**
    * FAQ 4: Two children (2yo + 12yo), základ dane 30,000€ (high income)
    *
-   * základ dane > 25,740 → high-income reduction algorithm
-   * Reduction per child: (30,000 − 25,740) / 10 / 12 × 12 = 4,260 / 10 = 426€
+   * základ dane > 27,432 → high-income reduction algorithm
+   * Reduction per child: (30,000 − 27,432) / 10 / 12 × 12 = 2,568 / 10 = 256.80€
    *
-   * Child 1 (under 15, 12 months): 1,200 − 426 = 774€
-   * Child 2 (under 15, 12 months): 1,200 − 426 = 774€
-   * Total: 1,548€
+   * Child 1 (under 15, 12 months): 1,200 − 256.80 = 943.20€
+   * Child 2 (under 15, 12 months): 1,200 − 256.80 = 943.20€
+   * Total: 1,886.40€
    */
   test('FAQ 4 – high-income reduction for two children', () => {
     const input = makeInput({
@@ -213,27 +214,27 @@ describe('Daňový bonus na dieťa – official FAQ examples (2025)', () => {
     const result = calculate(input)
 
     expect(result.r038.plus(result.r045).toNumber()).toBe(30000)
-    expect(result.danovyBonusNaDieta.danovyBonus.toNumber()).toBe(1548)
-    expect(result.r117.toNumber()).toBe(1548)
+    expect(result.danovyBonusNaDieta.danovyBonus.toNumber()).toBe(1886.4)
+    expect(result.r117.toNumber()).toBe(1886.4)
   })
 
   /**
    * FAQ 5: One 5yo child (whole year) + second child born November 2025, základ dane 30,000€
    *
-   * základ dane > 25,740 → high-income reduction algorithm
-   * basePom = (30,000 − 25,740) / 10 / 12 = 35.5
+   * základ dane > 27,432 → high-income reduction algorithm
+   * basePom = (30,000 − 27,432) / 10 / 12 = 21.4
    *
    * Child 1 (5yo, 12 months under 15):
    *   pom = basePom (not rounded, 12 months)
-   *   Reduction = round(35.5 × 12) = 426€
-   *   Bonus = 1,200 − 426 = 774€
+   *   Reduction = round(21.4 × 12) = 256.80€
+   *   Bonus = 1,200 − 256.80 = 943.20€
    *
    * Child 2 (born Nov, 2 months under 15):
-   *   pom = round(35.5) = 35.50
-   *   Reduction = round(35.50 × 2) = 71€
-   *   Bonus = 200 − 71 = 129€
+   *   pom = round(21.4) = 21.40
+   *   Reduction = round(21.40 × 2) = 42.80€
+   *   Bonus = 200 − 42.80 = 157.20€
    *
-   * Total: 774 + 129 = 903€
+   * Total: 943.20 + 157.20 = 1,100.40€
    */
   test('FAQ 5 – high-income reduction with partial-year child', () => {
     const input = makeInput({
@@ -259,8 +260,8 @@ describe('Daňový bonus na dieťa – official FAQ examples (2025)', () => {
     const result = calculate(input)
 
     expect(result.r038.plus(result.r045).toNumber()).toBe(30000)
-    expect(result.danovyBonusNaDieta.danovyBonus.toNumber()).toBe(903)
-    expect(result.r117.toNumber()).toBe(903)
+    expect(result.danovyBonusNaDieta.danovyBonus.toNumber()).toBe(1100.4)
+    expect(result.r117.toNumber()).toBe(1100.4)
   })
 })
 
