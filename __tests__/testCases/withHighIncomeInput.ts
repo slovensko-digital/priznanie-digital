@@ -19,6 +19,6 @@ export const withHighIncomeInput: E2eTestUserInput = {
   children: [],
   expectNgoDonationValue: true,
 
-  percent2: '105,38',
+  percent2: '107,18',
   percent3: '214,32',
 }

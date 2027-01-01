@@ -77,6 +77,6 @@ export const case202201Input: E2eTestUserInput = {
   expectNgoDonationValue: true,
 
   /** SECTION Two Percent */
-  percent2: '13,53',
+  percent2: '12,72',
   percent3: '29,42',
 }

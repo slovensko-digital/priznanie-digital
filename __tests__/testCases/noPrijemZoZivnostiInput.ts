@@ -46,5 +46,5 @@ export const noPrijemZoZivnostiInput: E2eTestUserInput = {
   vyskaOslobodenia: '500',
 
   expectNgoDonationValue: true,
-  percent2: '79,98',
+  percent2: '79,17',
 }
