@@ -596,14 +596,11 @@ const executePostponeCase = (testCase: string) => {
 
         cy.get('#form-buttons-load-dialog-confirm > .ui-button-text').click()
         cy.get('#form-button-validate').click().should(formSuccessful(stub))
-        const ignoredError = `Navýšenie základu dane o základ dane druhej oprávnenej osoby je možné len ak táto osba je oprávnenou, aspoň za jeden totožný mesiac, za ktorý si daňovník uplatňuje daňový bonus a zároveň na začiatku ktorého druhá oprávnená osoba splnila podmienky na uplatnenie daňového bonusu.`
 
         cy.get('#errorsContainer')
           .invoke('text')
           .then((text) => {
-            // remove the known, non-actionable message and assert no other text remains
-            const remaining = text.replace(ignoredError, '').trim()
-            expect(remaining).to.equal('')
+            expect(text).to.equal('')
           })
           .then(() => done())
       },
