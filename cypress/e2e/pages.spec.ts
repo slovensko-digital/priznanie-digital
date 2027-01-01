@@ -3,6 +3,7 @@
 import { withEmploymentInput } from '../../__tests__/testCases/withEmploymentInput'
 import { withChildrenInput } from '../../__tests__/testCases/withChildrenInput'
 import { baseInput } from '../../__tests__/testCases/baseInput'
+import { generateRodneCislo } from '../../__tests__/utils/generateRodneCislo'
 
 import { TaxFormUserInput } from '../../src/types/TaxFormUserInput'
 import { Route, PostponeRoute, homeRoute } from '../../src/lib/routes'
@@ -447,6 +448,17 @@ describe('osobne-udaje page', () => {
 })
 
 describe('Children page', () => {
+  const bornInSeptember = generateRodneCislo({
+    turnsAge: 0,
+    turnsAgeInMonth: 9,
+    gender: 'MALE',
+  }).pure
+  const bonusEndsInSeptember = generateRodneCislo({
+    turnsAge: MAX_CHILD_AGE_BONUS,
+    turnsAgeInMonth: 9,
+    gender: 'MALE',
+  }).withDelimeter
+
   it('has working validation', () => {
     navigateEligibleToChildrenPage()
     assertUrl('/deti')
@@ -660,7 +672,7 @@ describe('Children page', () => {
 
     cy.get('[data-test="children[0].priezviskoMeno-input"]').type('John Doe')
 
-    cy.get('[data-test="children[0].rodneCislo-input"]').type('2509076922')
+    cy.get('[data-test="children[0].rodneCislo-input"]').type(bornInSeptember)
     cy.contains(
       'Daňový bonus si môžete uplatniť v mesiacoch September až December',
     )
@@ -677,7 +689,9 @@ describe('Children page', () => {
 
     cy.get('[data-test="children[0].priezviskoMeno-input"]').type('John Doe')
 
-    cy.get('[data-test="children[0].rodneCislo-input"]').type('070907/4762')
+    cy.get('[data-test="children[0].rodneCislo-input"]').type(
+      bonusEndsInSeptember,
+    )
     cy.contains(
       'Daňový bonus si môžete uplatniť v mesiacoch Január až September',
     )
@@ -692,7 +706,7 @@ describe('Children page', () => {
     getInput('hasChildren', '-yes').click()
 
     // Kid born in September of tax year
-    cy.get('[data-test="children[0].rodneCislo-input"]').type('2509076922')
+    cy.get('[data-test="children[0].rodneCislo-input"]').type(bornInSeptember)
     cy.get('[data-test="children[0].m10-input"]').click()
     cy.get('[data-test="children[0].m10-input"]').should('be.checked')
 
@@ -713,7 +727,9 @@ describe('Children page', () => {
 
     // Kid with bonus ending in September of tax year
     cy.get('[data-test="children[0].priezviskoMeno-input"]').type('John Doe')
-    cy.get('[data-test="children[0].rodneCislo-input"]').type('070907/4762')
+    cy.get('[data-test="children[0].rodneCislo-input"]').type(
+      bonusEndsInSeptember,
+    )
     cy.get('[data-test="children[0].m02-input"]').click()
     cy.get('[data-test="children[0].m03-input"]').click()
 

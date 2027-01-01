@@ -16,7 +16,7 @@ export const case202505Input: E2eTestUserInput = {
   datum: '08.02.2026',
 
   prijem_zo_zivnosti: true,
-  t1r10_prijmy: '11000',
+  t1r10_prijmy: '15000',
   priloha3_r11_socialne: '1200',
   priloha3_r13_zdravotne: '650',
   zaplatenePreddavky: '0',
@@ -86,6 +86,6 @@ export const case202505Input: E2eTestUserInput = {
   dve_percenta_rodicom: 'nie',
 
   expectNgoDonationValue: true,
-  percent2: '4,21',
-  percent3: '6,31',
+  percent2: '3,98',
+  percent3: '5,96',
 }
